@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T07:45:21Z",
+ "generated": "2026-11-28T20:00:29Z",
  "count": 260,
  "works": [
   {
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1868,
+   "stars": 1869,
    "forks": 141,
    "language": "HTML",
    "license": "MIT",
@@ -34,7 +34,7 @@
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
    "stars": 725,
-   "forks": 65,
+   "forks": 64,
    "language": "Python",
    "license": "MIT",
    "created": "2026-09-29",
@@ -65,7 +65,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 599,
+   "stars": 601,
    "forks": 40,
    "language": "JavaScript",
    "license": "MIT",
@@ -143,7 +143,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/157094672?v=4",
    "url": "https://github.com/syydaniel/awesome-code-animation",
    "description": "按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations & music videos with code, indexed by visual style",
-   "stars": 195,
+   "stars": 199,
    "forks": 20,
    "language": "HTML",
    "license": "CC0-1.0",
@@ -539,6 +539,34 @@
    "families": []
   },
   {
+   "repo": "SelinLee/ai-moe-atlas",
+   "name": "ai-moe-atlas",
+   "owner": "SelinLee",
+   "avatar": "https://avatars.githubusercontent.com/u/8092113?v=4",
+   "url": "https://github.com/SelinLee/ai-moe-atlas",
+   "description": "AI character atlas and asset toolkit · 中文 / English / 日本語 · Collect existing artwork, preserve provenance, normalize assets",
+   "stars": 12,
+   "forks": 1,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "created": "2026-09-27",
+   "pushed": "2026-11-28",
+   "demo": "https://selinlee.github.io/ai-moe-atlas/",
+   "homepage": "https://selinlee.github.io/ai-moe-atlas/",
+   "bilibili": [
+    "BV1fYpn6SEk9",
+    "BV14Cnu64ErL",
+    "BV1hXnQ6nEDc"
+   ],
+   "youtube": [],
+   "models": [],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/SelinLee/ai-moe-atlas/main/public/generated/ai-models-v5/openai-preview.webp",
+   "og": "https://opengraph.githubassets.com/1/SelinLee/ai-moe-atlas",
+   "families": []
+  },
+  {
    "repo": "Lavandis/archworld.execute",
    "name": "archworld.execute",
    "owner": "Lavandis",
@@ -586,34 +614,6 @@
    "form": "web",
    "preview": "https://raw.githubusercontent.com/Cryolitia/artworks/main/biocard/BioCard_v0.3.png",
    "og": "https://opengraph.githubassets.com/1/Cryolitia/artworks",
-   "families": []
-  },
-  {
-   "repo": "SelinLee/ai-moe-atlas",
-   "name": "ai-moe-atlas",
-   "owner": "SelinLee",
-   "avatar": "https://avatars.githubusercontent.com/u/8092113?v=4",
-   "url": "https://github.com/SelinLee/ai-moe-atlas",
-   "description": "AI character atlas and asset toolkit · 中文 / English / 日本語 · Collect existing artwork, preserve provenance, normalize assets",
-   "stars": 11,
-   "forks": 1,
-   "language": "JavaScript",
-   "license": "NOASSERTION",
-   "created": "2026-09-27",
-   "pushed": "2026-11-27",
-   "demo": "https://selinlee.github.io/ai-moe-atlas/",
-   "homepage": "https://selinlee.github.io/ai-moe-atlas/",
-   "bilibili": [
-    "BV1fYpn6SEk9",
-    "BV14Cnu64ErL",
-    "BV1kxWV6KE6o"
-   ],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/SelinLee/ai-moe-atlas/main/public/generated/ai-models-v5/openai-preview.webp",
-   "og": "https://opengraph.githubassets.com/1/SelinLee/ai-moe-atlas",
    "families": []
   },
   {
@@ -680,7 +680,7 @@
    "language": null,
    "license": "CC0-1.0",
    "created": "2026-09-24",
-   "pushed": "2026-11-27",
+   "pushed": "2026-11-28",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1118,7 +1118,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-11-27",
+   "pushed": "2026-11-28",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1981,7 +1981,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-11-27",
+   "pushed": "2026-11-28",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -2421,30 +2421,6 @@
    "families": [
     "DeepSeek"
    ]
-  },
-  {
-   "repo": "Quanwanzi/DSHwithqun-creation",
-   "name": "DSHwithqun-creation",
-   "owner": "Quanwanzi",
-   "avatar": "https://avatars.githubusercontent.com/u/361994533?v=4",
-   "url": "https://github.com/Quanwanzi/DSHwithqun-creation",
-   "description": "基于AI为主的编程项目",
-   "stars": 1,
-   "forks": 0,
-   "language": "PowerShell",
-   "license": null,
-   "created": "2026-11-27",
-   "pushed": "2026-11-27",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "code",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/Quanwanzi/DSHwithqun-creation",
-   "families": []
   },
   {
    "repo": "XYX-CN/GPT6.2Astra-world-execute-me",
@@ -6630,6 +6606,32 @@
    "families": [
     "Gemini"
    ]
+  },
+  {
+   "repo": "pzhpz/world_player",
+   "name": "world_player",
+   "owner": "pzhpz",
+   "avatar": "https://avatars.githubusercontent.com/u/151965290?v=4",
+   "url": "https://github.com/pzhpz/world_player",
+   "description": "原作者没找到(先声明不是我做的)",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "license": "MIT",
+   "created": "2026-11-28",
+   "pushed": "2026-11-28",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1xCai6aE9g"
+   ],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "terminal",
+   "preview": "https://raw.githubusercontent.com/pzhpz/world_player/main/%E9%A2%84%E8%A7%88/t0030_00.png",
+   "og": "https://opengraph.githubassets.com/1/pzhpz/world_player",
+   "families": []
   }
  ]
 }
