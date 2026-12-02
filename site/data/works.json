@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:59:42Z",
+ "generated": "2026-12-02T02:19:24Z",
  "count": 266,
  "works": [
   {
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1882,
+   "stars": 1886,
    "forks": 143,
    "language": "HTML",
    "license": "MIT",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 727,
+   "stars": 728,
    "forks": 65,
    "language": "Python",
    "license": "MIT",
@@ -65,7 +65,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 607,
+   "stars": 608,
    "forks": 40,
    "language": "JavaScript",
    "license": "MIT",
@@ -95,7 +95,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25396929?v=4",
    "url": "https://github.com/yym8224961/world.execute-me-ascii",
    "description": "world.execute(me); —ascii",
-   "stars": 393,
+   "stars": 394,
    "forks": 34,
    "language": "Python",
    "license": null,
@@ -143,7 +143,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/157094672?v=4",
    "url": "https://github.com/syydaniel/awesome-code-animation",
    "description": "按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations & music videos with code, indexed by visual style",
-   "stars": 215,
+   "stars": 224,
    "forks": 22,
    "language": "HTML",
    "license": "CC0-1.0",
@@ -173,7 +173,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/8733829?v=4",
    "url": "https://github.com/syuchan1005/Mili-song-source-codes",
    "description": "",
-   "stars": 175,
+   "stars": 176,
    "forks": 19,
    "language": "Java",
    "license": null,
@@ -498,7 +498,7 @@
    "language": "JavaScript",
    "license": "NOASSERTION",
    "created": "2026-09-27",
-   "pushed": "2026-11-30",
+   "pushed": "2026-12-01",
    "demo": "https://selinlee.github.io/ai-moe-atlas/",
    "homepage": "https://selinlee.github.io/ai-moe-atlas/",
    "bilibili": [
@@ -623,7 +623,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/206544727?v=4",
    "url": "https://github.com/Sy2RK/DeepSeek-V4-1-Flash-world.execute-me-",
    "description": "AGI",
-   "stars": 10,
+   "stars": 11,
    "forks": 1,
    "language": "JavaScript",
    "license": "NOASSERTION",
@@ -680,7 +680,7 @@
    "language": null,
    "license": "CC0-1.0",
    "created": "2026-09-24",
-   "pushed": "2026-11-30",
+   "pushed": "2026-12-01",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -772,30 +772,6 @@
    "families": []
   },
   {
-   "repo": "MoYoez/MoYoez",
-   "name": "MoYoez",
-   "owner": "MoYoez",
-   "avatar": "https://avatars.githubusercontent.com/u/30306672?v=4",
-   "url": "https://github.com/MoYoez/MoYoez",
-   "description": "",
-   "stars": 6,
-   "forks": 0,
-   "language": "HTML",
-   "license": null,
-   "created": "2021-12-13",
-   "pushed": "2026-11-30",
-   "demo": "mo-yoez.vercel.app",
-   "homepage": "mo-yoez.vercel.app",
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "human",
-   "form": "web",
-   "preview": "https://base.lemonkoi.one/img_service/ec43126fgy1go7lc9ta0bj22bc1awkjr.jpg",
-   "og": "https://opengraph.githubassets.com/1/MoYoez/MoYoez",
-   "families": []
-  },
-  {
    "repo": "Sy2RK/DeepSeek-V4-Flash-Vision-Exp-World.Execute-me-",
    "name": "DeepSeek-V4-Flash-Vision-Exp-World.Execute-me-",
    "owner": "Sy2RK",
@@ -822,6 +798,30 @@
    "families": [
     "DeepSeek"
    ]
+  },
+  {
+   "repo": "Tests4gptplay/ai-gijinka-art-world",
+   "name": "ai-gijinka-art-world",
+   "owner": "Tests4gptplay",
+   "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
+   "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
+   "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
+   "stars": 6,
+   "forks": 0,
+   "language": null,
+   "license": "NOASSERTION",
+   "created": "2026-10-18",
+   "pushed": "2026-11-30",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "ai",
+   "form": "code",
+   "preview": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-01.png",
+   "og": "https://opengraph.githubassets.com/1/Tests4gptplay/ai-gijinka-art-world",
+   "families": []
   },
   {
    "repo": "seasnakes/world.execute-me-wallpaper",
@@ -901,30 +901,6 @@
    "form": "terminal",
    "preview": "https://raw.githubusercontent.com/KeithTMaxwell/dsh-skin-deepsea-tui/main/docs/screenshots/deepsea-desktop.png",
    "og": "https://opengraph.githubassets.com/1/KeithTMaxwell/dsh-skin-deepsea-tui",
-   "families": []
-  },
-  {
-   "repo": "Tests4gptplay/ai-gijinka-art-world",
-   "name": "ai-gijinka-art-world",
-   "owner": "Tests4gptplay",
-   "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
-   "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
-   "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
-   "stars": 5,
-   "forks": 0,
-   "language": null,
-   "license": "NOASSERTION",
-   "created": "2026-10-18",
-   "pushed": "2026-11-30",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "code",
-   "preview": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-01.png",
-   "og": "https://opengraph.githubassets.com/1/Tests4gptplay/ai-gijinka-art-world",
    "families": []
   },
   {
@@ -1027,6 +1003,34 @@
    "og": "https://opengraph.githubassets.com/1/eugenewang5425/world-execute-me",
    "families": [
     "GPT / Codex"
+   ]
+  },
+  {
+   "repo": "Tkingxiao/deepseek-world-execute-me-crt",
+   "name": "deepseek-world-execute-me-crt",
+   "owner": "Tkingxiao",
+   "avatar": "https://avatars.githubusercontent.com/u/143373016?v=4",
+   "url": "https://github.com/Tkingxiao/deepseek-world-execute-me-crt",
+   "description": "",
+   "stars": 3,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "created": "2026-09-30",
+   "pushed": "2026-09-30",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "DeepSeek"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/Tkingxiao/deepseek-world-execute-me-crt",
+   "families": [
+    "DeepSeek"
    ]
   },
   {
@@ -1142,7 +1146,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-11-30",
+   "pushed": "2026-12-01",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1203,34 +1207,6 @@
    "preview": "https://raw.githubusercontent.com/BreadS00/world-execute-me-terminal-mv/main/banner.png",
    "og": "https://opengraph.githubassets.com/1/BreadS00/world-execute-me-terminal-mv",
    "families": []
-  },
-  {
-   "repo": "Tkingxiao/deepseek-world-execute-me-crt",
-   "name": "deepseek-world-execute-me-crt",
-   "owner": "Tkingxiao",
-   "avatar": "https://avatars.githubusercontent.com/u/143373016?v=4",
-   "url": "https://github.com/Tkingxiao/deepseek-world-execute-me-crt",
-   "description": "",
-   "stars": 2,
-   "forks": 0,
-   "language": "JavaScript",
-   "license": "NOASSERTION",
-   "created": "2026-09-30",
-   "pushed": "2026-09-30",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [
-    "DeepSeek"
-   ],
-   "maker": "ai",
-   "form": "web",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/Tkingxiao/deepseek-world-execute-me-crt",
-   "families": [
-    "DeepSeek"
-   ]
   },
   {
    "repo": "CENSEDAXIS20025/AI-Music-MV-Remake",
@@ -2005,7 +1981,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-11-30",
+   "pushed": "2026-12-01",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -2496,6 +2472,38 @@
    "og": "https://opengraph.githubassets.com/1/XYX-CN/GPT6.2Astra-world-execute-me",
    "families": [
     "GPT / Codex"
+   ]
+  },
+  {
+   "repo": "takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude",
+   "name": "world-execute-me_DeepSeek-GPT-Claude",
+   "owner": "takinaye8-lang",
+   "avatar": "https://avatars.githubusercontent.com/u/343375724?v=4",
+   "url": "https://github.com/takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude",
+   "description": "",
+   "stars": 1,
+   "forks": 0,
+   "language": "TypeScript",
+   "license": "NOASSERTION",
+   "created": "2026-11-29",
+   "pushed": "2026-11-29",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "DeepSeek",
+    "GPT",
+    "Claude"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude/main/covers/cover-a.png",
+   "og": "https://opengraph.githubassets.com/1/takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude",
+   "families": [
+    "DeepSeek",
+    "GPT / Codex",
+    "Claude"
    ]
   },
   {
@@ -6737,36 +6745,30 @@
    "families": []
   },
   {
-   "repo": "takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude",
-   "name": "world-execute-me_DeepSeek-GPT-Claude",
-   "owner": "takinaye8-lang",
-   "avatar": "https://avatars.githubusercontent.com/u/343375724?v=4",
-   "url": "https://github.com/takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude",
-   "description": "",
+   "repo": "rendotiso/world.executeme.cpp",
+   "name": "world.executeme.cpp",
+   "owner": "rendotiso",
+   "avatar": "https://avatars.githubusercontent.com/u/167512819?v=4",
+   "url": "https://github.com/rendotiso/world.executeme.cpp",
+   "description": "C++ implementation for the song world.execute(me).",
    "stars": 0,
    "forks": 0,
-   "language": "TypeScript",
-   "license": "NOASSERTION",
+   "language": "C++",
+   "license": null,
    "created": "2026-11-29",
    "pushed": "2026-11-29",
    "demo": null,
    "homepage": null,
    "bilibili": [],
-   "youtube": [],
-   "models": [
-    "DeepSeek",
-    "GPT",
-    "Claude"
+   "youtube": [
+    "ESx_hy1n7HA"
    ],
-   "maker": "ai",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude/main/covers/cover-a.png",
-   "og": "https://opengraph.githubassets.com/1/takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude",
-   "families": [
-    "DeepSeek",
-    "GPT / Codex",
-    "Claude"
-   ]
+   "models": [],
+   "maker": "unknown",
+   "form": "code",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/rendotiso/world.executeme.cpp",
+   "families": []
   },
   {
    "repo": "lh674717834-art/hachimi-mv",
@@ -6780,7 +6782,7 @@
    "language": "Python",
    "license": null,
    "created": "2026-11-30",
-   "pushed": "2026-11-30",
+   "pushed": "2026-12-01",
    "demo": null,
    "homepage": null,
    "bilibili": [
