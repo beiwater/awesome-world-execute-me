@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T07:12:07Z",
- "count": 266,
+ "generated": "2026-12-04T07:56:23Z",
+ "count": 268,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -9,8 +9,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1896,
-   "forks": 143,
+   "stars": 1899,
+   "forks": 144,
    "language": "HTML",
    "license": "MIT",
    "created": "2026-04-11",
@@ -65,7 +65,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 611,
+   "stars": 614,
    "forks": 42,
    "language": "JavaScript",
    "license": "MIT",
@@ -95,7 +95,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25396929?v=4",
    "url": "https://github.com/yym8224961/world.execute-me-ascii",
    "description": "world.execute(me); —ascii",
-   "stars": 394,
+   "stars": 393,
    "forks": 34,
    "language": "Python",
    "license": null,
@@ -143,8 +143,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/157094672?v=4",
    "url": "https://github.com/syydaniel/awesome-code-animation",
    "description": "按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations & music videos with code, indexed by visual style",
-   "stars": 238,
-   "forks": 23,
+   "stars": 246,
+   "forks": 24,
    "language": "HTML",
    "license": "CC0-1.0",
    "created": "2026-11-03",
@@ -252,7 +252,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/274984793?v=4",
    "url": "https://github.com/FrostNovaOrg/world-execute-web",
    "description": "The web player for a fully code-generated music video of Mili's \"world.execute (me) ;\": every frame rendered live in your browser",
-   "stars": 61,
+   "stars": 62,
    "forks": 8,
    "language": "JavaScript",
    "license": "AGPL-3.0",
@@ -276,7 +276,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/15907444?v=4",
    "url": "https://github.com/HuJK/world-execute-me-mv",
    "description": "",
-   "stars": 56,
+   "stars": 57,
    "forks": 7,
    "language": "TypeScript",
    "license": null,
@@ -494,11 +494,11 @@
    "url": "https://github.com/SelinLee/ai-moe-atlas",
    "description": "AI character atlas and asset toolkit · 中文 / English / 日本語 · Collect existing artwork, preserve provenance, normalize assets",
    "stars": 17,
-   "forks": 1,
+   "forks": 0,
    "language": "JavaScript",
    "license": "NOASSERTION",
    "created": "2026-09-27",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "demo": "https://selinlee.github.io/ai-moe-atlas/",
    "homepage": "https://selinlee.github.io/ai-moe-atlas/",
    "bilibili": [
@@ -680,7 +680,7 @@
    "language": null,
    "license": "CC0-1.0",
    "created": "2026-09-24",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -769,6 +769,30 @@
    "form": "code",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/ProbiusOfficial/world.execute.me",
+   "families": []
+  },
+  {
+   "repo": "MoYoez/MoYoez",
+   "name": "MoYoez",
+   "owner": "MoYoez",
+   "avatar": "https://avatars.githubusercontent.com/u/30306672?v=4",
+   "url": "https://github.com/MoYoez/MoYoez",
+   "description": "",
+   "stars": 6,
+   "forks": 0,
+   "language": "HTML",
+   "license": null,
+   "created": "2021-12-13",
+   "pushed": "2026-12-03",
+   "demo": "mo-yoez.vercel.app",
+   "homepage": "mo-yoez.vercel.app",
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "human",
+   "form": "web",
+   "preview": "https://base.lemonkoi.one/img_service/ec43126fgy1go7lc9ta0bj22bc1awkjr.jpg",
+   "og": "https://opengraph.githubassets.com/1/MoYoez/MoYoez",
    "families": []
   },
   {
@@ -1146,7 +1170,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-04",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1413,6 +1437,34 @@
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/xunfe/mv-renderer",
    "families": []
+  },
+  {
+   "repo": "XYX-CN/GPT6.2Astra-world-execute-me",
+   "name": "GPT6.2Astra-world-execute-me",
+   "owner": "XYX-CN",
+   "avatar": "https://avatars.githubusercontent.com/u/234514732?v=4",
+   "url": "https://github.com/XYX-CN/GPT6.2Astra-world-execute-me",
+   "description": "Astra 终端音乐影像 · 第四次修订 | Python, Canvas & FFmpeg",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "license": null,
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "GPT-6.2 Astra"
+   ],
+   "maker": "ai",
+   "form": "terminal",
+   "preview": "https://raw.githubusercontent.com/XYX-CN/GPT6.2Astra-world-execute-me/main/docs/images/r4-queue.webp",
+   "og": "https://opengraph.githubassets.com/1/XYX-CN/GPT6.2Astra-world-execute-me",
+   "families": [
+    "GPT / Codex"
+   ]
   },
   {
    "repo": "Algeran-iw/WorldExecute",
@@ -1981,7 +2033,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -2447,34 +2499,6 @@
    ]
   },
   {
-   "repo": "XYX-CN/GPT6.2Astra-world-execute-me",
-   "name": "GPT6.2Astra-world-execute-me",
-   "owner": "XYX-CN",
-   "avatar": "https://avatars.githubusercontent.com/u/234514732?v=4",
-   "url": "https://github.com/XYX-CN/GPT6.2Astra-world-execute-me",
-   "description": "Astra 终端音乐影像 · 第四次修订 | Python, Canvas & FFmpeg",
-   "stars": 1,
-   "forks": 0,
-   "language": "Python",
-   "license": null,
-   "created": "2026-11-27",
-   "pushed": "2026-11-27",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [
-    "GPT-6.2 Astra"
-   ],
-   "maker": "ai",
-   "form": "terminal",
-   "preview": "https://raw.githubusercontent.com/XYX-CN/GPT6.2Astra-world-execute-me/main/docs/images/r4-queue.webp",
-   "og": "https://opengraph.githubassets.com/1/XYX-CN/GPT6.2Astra-world-execute-me",
-   "families": [
-    "GPT / Codex"
-   ]
-  },
-  {
    "repo": "takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude",
    "name": "world-execute-me_DeepSeek-GPT-Claude",
    "owner": "takinaye8-lang",
@@ -2504,6 +2528,36 @@
     "DeepSeek",
     "GPT / Codex",
     "Claude"
+   ]
+  },
+  {
+   "repo": "ASGM258/world-excute-me-Gemini",
+   "name": "world-excute-me-Gemini",
+   "owner": "ASGM258",
+   "avatar": "https://avatars.githubusercontent.com/u/205165931?v=4",
+   "url": "https://github.com/ASGM258/world-excute-me-Gemini",
+   "description": "",
+   "stars": 1,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "created": "2026-12-03",
+   "pushed": "2026-12-03",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV186pc65E68"
+   ],
+   "youtube": [],
+   "models": [
+    "Gemini"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/ASGM258/world-excute-me-Gemini",
+   "families": [
+    "Gemini"
    ]
   },
   {
@@ -3861,7 +3915,7 @@
    "language": "HTML",
    "license": null,
    "created": "2026-08-22",
-   "pushed": "2026-11-26",
+   "pushed": "2026-12-04",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -6344,14 +6398,14 @@
    "language": null,
    "license": null,
    "created": "2026-11-14",
-   "pushed": "2026-11-16",
+   "pushed": "2026-12-03",
    "demo": null,
    "homepage": null,
    "bilibili": [],
    "youtube": [],
    "models": [],
    "maker": "ai",
-   "form": "code",
+   "form": "terminal",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/Najabom/World.Execute-Me-MV-PROMPT-Arebia",
    "families": []
@@ -6779,10 +6833,10 @@
    "description": "哈基米.exe × INTERNET OVERDOSE 代码逐帧 MV 工程（分镜脚本 + 6套多表情立绘 + 动态原型）",
    "stars": 0,
    "forks": 0,
-   "language": "Python",
+   "language": "JavaScript",
    "license": null,
    "created": "2026-11-30",
-   "pushed": "2026-12-01",
+   "pushed": "2026-12-03",
    "demo": null,
    "homepage": null,
    "bilibili": [
@@ -6791,7 +6845,7 @@
    "youtube": [],
    "models": [],
    "maker": "unknown",
-   "form": "video",
+   "form": "web",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/lh674717834-art/hachimi-mv",
    "families": []
