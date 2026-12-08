@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T01:59:38Z",
+ "generated": "2026-12-08T18:20:27Z",
  "count": 272,
  "works": [
   {
@@ -9,8 +9,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1914,
-   "forks": 147,
+   "stars": 1919,
+   "forks": 148,
    "language": "HTML",
    "license": "MIT",
    "created": "2026-04-11",
@@ -65,8 +65,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 620,
-   "forks": 42,
+   "stars": 624,
+   "forks": 43,
    "language": "JavaScript",
    "license": "MIT",
    "created": "2026-10-06",
@@ -119,8 +119,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/157094672?v=4",
    "url": "https://github.com/syydaniel/awesome-code-animation",
    "description": "按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations & music videos with code, indexed by visual style",
-   "stars": 264,
-   "forks": 26,
+   "stars": 272,
+   "forks": 27,
    "language": "HTML",
    "license": "CC0-1.0",
    "created": "2026-11-03",
@@ -680,7 +680,7 @@
    "language": null,
    "license": "CC0-1.0",
    "created": "2026-09-24",
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-08",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -748,6 +748,30 @@
    "families": []
   },
   {
+   "repo": "Tests4gptplay/ai-gijinka-art-world",
+   "name": "ai-gijinka-art-world",
+   "owner": "Tests4gptplay",
+   "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
+   "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
+   "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
+   "stars": 8,
+   "forks": 1,
+   "language": null,
+   "license": "NOASSERTION",
+   "created": "2026-10-18",
+   "pushed": "2026-11-30",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "ai",
+   "form": "code",
+   "preview": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-01.png",
+   "og": "https://opengraph.githubassets.com/1/Tests4gptplay/ai-gijinka-art-world",
+   "families": []
+  },
+  {
    "repo": "ProbiusOfficial/world.execute.me",
    "name": "world.execute.me",
    "owner": "ProbiusOfficial",
@@ -769,54 +793,6 @@
    "form": "code",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/ProbiusOfficial/world.execute.me",
-   "families": []
-  },
-  {
-   "repo": "Tests4gptplay/ai-gijinka-art-world",
-   "name": "ai-gijinka-art-world",
-   "owner": "Tests4gptplay",
-   "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
-   "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
-   "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
-   "stars": 7,
-   "forks": 1,
-   "language": null,
-   "license": "NOASSERTION",
-   "created": "2026-10-18",
-   "pushed": "2026-11-30",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "code",
-   "preview": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-01.png",
-   "og": "https://opengraph.githubassets.com/1/Tests4gptplay/ai-gijinka-art-world",
-   "families": []
-  },
-  {
-   "repo": "MoYoez/MoYoez",
-   "name": "MoYoez",
-   "owner": "MoYoez",
-   "avatar": "https://avatars.githubusercontent.com/u/30306672?v=4",
-   "url": "https://github.com/MoYoez/MoYoez",
-   "description": "",
-   "stars": 6,
-   "forks": 0,
-   "language": "HTML",
-   "license": null,
-   "created": "2021-12-13",
-   "pushed": "2026-12-07",
-   "demo": "mo-yoez.vercel.app",
-   "homepage": "mo-yoez.vercel.app",
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "human",
-   "form": "web",
-   "preview": "https://base.lemonkoi.one/img_service/ec43126fgy1go7lc9ta0bj22bc1awkjr.jpg",
-   "og": "https://opengraph.githubassets.com/1/MoYoez/MoYoez",
    "families": []
   },
   {
@@ -1139,6 +1115,38 @@
    ]
   },
   {
+   "repo": "ruziniuuuuu/awesome-hajimi",
+   "name": "awesome-hajimi",
+   "owner": "ruziniuuuuu",
+   "avatar": "https://avatars.githubusercontent.com/u/54934297?v=4",
+   "url": "https://github.com/ruziniuuuuu/awesome-hajimi",
+   "description": "A collection of hajimi (哈基米 in Chinese) on the Internet.",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "license": null,
+   "created": "2025-07-04",
+   "pushed": "2026-12-08",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1Y9CFzEEa4",
+    "BV1zBCFzbEZE",
+    "BV1peCFzwELX"
+   ],
+   "youtube": [],
+   "models": [
+    "Gemini 4"
+   ],
+   "maker": "ai",
+   "form": "video",
+   "preview": "https://raw.githubusercontent.com/ruziniuuuuu/awesome-hajimi/main/assets/covers/BV1Y9CFzEEa4.jpg",
+   "og": "https://opengraph.githubassets.com/1/ruziniuuuuu/awesome-hajimi",
+   "families": [
+    "Gemini"
+   ]
+  },
+  {
    "repo": "chaxiteamat/word-execute-me",
    "name": "word-execute-me",
    "owner": "chaxiteamat",
@@ -1198,7 +1206,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-08",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1310,6 +1318,45 @@
    "og": "https://opengraph.githubassets.com/1/ZioyeaMu/world.execute-me",
    "families": [
     "DeepSeek"
+   ]
+  },
+  {
+   "repo": "beiwater/awesome-world-execute-me",
+   "name": "awesome-world-execute-me",
+   "owner": "beiwater",
+   "avatar": "https://avatars.githubusercontent.com/u/232562124?v=4",
+   "url": "https://github.com/beiwater/awesome-world-execute-me",
+   "description": "world.execute(gallery); — Mili《world.execute(me);》GitHub 二创作品馆：网页 / 终端 / PV / AI 擂台，自动更新",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "license": "CC0-1.0",
+   "created": "2026-10-04",
+   "pushed": "2026-12-08",
+   "demo": "https://beiwater.github.io/awesome-world-execute-me/",
+   "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
+   "bilibili": [
+    "BV1xCai6aE9g",
+    "BV186pc65E68",
+    "BV1DNxU6WEqv"
+   ],
+   "youtube": [
+    "q89Eze8hYSE",
+    "ESx_hy1n7HA"
+   ],
+   "models": [
+    "DeepSeek V4.1 Flash",
+    "GPT-6 Astra",
+    "GPT-6",
+    "GPT-6 Ultra"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/beiwater/awesome-world-execute-me/main/docs/preview.png",
+   "og": "https://opengraph.githubassets.com/1/beiwater/awesome-world-execute-me",
+   "families": [
+    "DeepSeek",
+    "GPT / Codex"
    ]
   },
   {
@@ -2020,45 +2067,6 @@
    "preview": "https://raw.githubusercontent.com/MingHuanYue/world-execute-me-tui/main/docs/preview.png",
    "og": "https://opengraph.githubassets.com/1/MingHuanYue/world-execute-me-tui",
    "families": []
-  },
-  {
-   "repo": "beiwater/awesome-world-execute-me",
-   "name": "awesome-world-execute-me",
-   "owner": "beiwater",
-   "avatar": "https://avatars.githubusercontent.com/u/232562124?v=4",
-   "url": "https://github.com/beiwater/awesome-world-execute-me",
-   "description": "world.execute(gallery); — Mili《world.execute(me);》GitHub 二创作品馆：网页 / 终端 / PV / AI 擂台，自动更新",
-   "stars": 1,
-   "forks": 0,
-   "language": "Python",
-   "license": "CC0-1.0",
-   "created": "2026-10-04",
-   "pushed": "2026-12-07",
-   "demo": "https://beiwater.github.io/awesome-world-execute-me/",
-   "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
-   "bilibili": [
-    "BV1xCai6aE9g",
-    "BV186pc65E68",
-    "BV1DNxU6WEqv"
-   ],
-   "youtube": [
-    "q89Eze8hYSE",
-    "ESx_hy1n7HA"
-   ],
-   "models": [
-    "DeepSeek V4.1 Flash",
-    "GPT-6 Astra",
-    "GPT-6",
-    "GPT-6 Ultra"
-   ],
-   "maker": "ai",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/beiwater/awesome-world-execute-me/main/docs/preview.png",
-   "og": "https://opengraph.githubassets.com/1/beiwater/awesome-world-execute-me",
-   "families": [
-    "DeepSeek",
-    "GPT / Codex"
-   ]
   },
   {
    "repo": "penyuhao/terminal-opera",
