@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T07:52:21Z",
- "count": 284,
+ "generated": "2026-12-15T10:05:25Z",
+ "count": 287,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -9,8 +9,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1948,
-   "forks": 151,
+   "stars": 1956,
+   "forks": 150,
    "language": "HTML",
    "license": "MIT",
    "created": "2026-04-11",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 739,
+   "stars": 743,
    "forks": 66,
    "language": "Python",
    "license": "MIT",
@@ -65,8 +65,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 660,
-   "forks": 48,
+   "stars": 683,
+   "forks": 50,
    "language": "JavaScript",
    "license": "MIT",
    "created": "2026-10-06",
@@ -95,7 +95,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25396929?v=4",
    "url": "https://github.com/yym8224961/world.execute-me-ascii",
    "description": "world.execute(me); —ascii",
-   "stars": 404,
+   "stars": 410,
    "forks": 34,
    "language": "Python",
    "license": null,
@@ -119,12 +119,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/157094672?v=4",
    "url": "https://github.com/syydaniel/awesome-code-animation",
    "description": "按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations & music videos with code, indexed by visual style",
-   "stars": 297,
+   "stars": 302,
    "forks": 29,
    "language": "HTML",
    "license": "CC0-1.0",
    "created": "2026-11-03",
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-14",
    "demo": "https://syydaniel.github.io/awesome-code-animation/",
    "homepage": null,
    "bilibili": [
@@ -200,7 +200,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/21135812?v=4",
    "url": "https://github.com/daun-io/world.execute.me.py",
    "description": "Python implementation of Mili - world.execute(me)",
-   "stars": 154,
+   "stars": 155,
    "forks": 7,
    "language": "Python",
    "license": null,
@@ -252,7 +252,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/15907444?v=4",
    "url": "https://github.com/HuJK/world-execute-me-mv",
    "description": "",
-   "stars": 68,
+   "stars": 69,
    "forks": 8,
    "language": "TypeScript",
    "license": null,
@@ -284,7 +284,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/274984793?v=4",
    "url": "https://github.com/FrostNovaOrg/world-execute-web",
    "description": "The web player for a fully code-generated music video of Mili's \"world.execute (me) ;\": every frame rendered live in your browser",
-   "stars": 62,
+   "stars": 64,
    "forks": 8,
    "language": "JavaScript",
    "license": "AGPL-3.0",
@@ -308,7 +308,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/173586187?v=4",
    "url": "https://github.com/pdog9963/littlecat",
    "description": "DeepSeek全能越狱",
-   "stars": 49,
+   "stars": 50,
    "forks": 9,
    "language": "JavaScript",
    "license": "GPL-3.0",
@@ -498,7 +498,7 @@
    "language": "JavaScript",
    "license": "NOASSERTION",
    "created": "2026-09-27",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-15",
    "demo": "https://selinlee.github.io/ai-moe-atlas/",
    "homepage": "https://selinlee.github.io/ai-moe-atlas/",
    "bilibili": [
@@ -538,6 +538,30 @@
    "form": "code",
    "preview": "https://raw.githubusercontent.com/LeonspaceX/world-execute-me/main/icon.ico",
    "og": "https://opengraph.githubassets.com/1/LeonspaceX/world-execute-me",
+   "families": []
+  },
+  {
+   "repo": "Tests4gptplay/ai-gijinka-art-world",
+   "name": "ai-gijinka-art-world",
+   "owner": "Tests4gptplay",
+   "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
+   "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
+   "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
+   "stars": 14,
+   "forks": 1,
+   "language": null,
+   "license": "NOASSERTION",
+   "created": "2026-10-18",
+   "pushed": "2026-12-15",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "ai",
+   "form": "code",
+   "preview": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/assets/fuzhu-ai-chan/da7a03e/minimax-09.png",
+   "og": "https://opengraph.githubassets.com/1/Tests4gptplay/ai-gijinka-art-world",
    "families": []
   },
   {
@@ -588,30 +612,6 @@
    "form": "terminal",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/Lavandis/archworld.execute",
-   "families": []
-  },
-  {
-   "repo": "Tests4gptplay/ai-gijinka-art-world",
-   "name": "ai-gijinka-art-world",
-   "owner": "Tests4gptplay",
-   "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
-   "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
-   "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
-   "stars": 12,
-   "forks": 1,
-   "language": null,
-   "license": "NOASSERTION",
-   "created": "2026-10-18",
-   "pushed": "2026-11-30",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "code",
-   "preview": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-01.png",
-   "og": "https://opengraph.githubassets.com/1/Tests4gptplay/ai-gijinka-art-world",
    "families": []
   },
   {
@@ -730,7 +730,7 @@
    "language": null,
    "license": "CC0-1.0",
    "created": "2026-09-24",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -915,7 +915,7 @@
    "language": "JavaScript",
    "license": "NOASSERTION",
    "created": "2026-10-16",
-   "pushed": "2026-10-31",
+   "pushed": "2026-12-14",
    "demo": null,
    "homepage": null,
    "bilibili": [
@@ -925,7 +925,7 @@
    "models": [],
    "maker": "unknown",
    "form": "terminal",
-   "preview": "https://raw.githubusercontent.com/KeithTMaxwell/dsh-skin-deepsea-tui/main/docs/screenshots/deepsea-desktop.png",
+   "preview": "https://raw.githubusercontent.com/KeithTMaxwell/dsh-skin-deepsea-tui/93610688511b88e5cb3711b3f57a87288133074f/docs/screenshots/deepsea-desktop.png",
    "og": "https://opengraph.githubassets.com/1/KeithTMaxwell/dsh-skin-deepsea-tui",
    "families": []
   },
@@ -1100,7 +1100,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -1239,7 +1239,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1393,7 +1393,7 @@
    "language": "Python",
    "license": null,
    "created": "2026-10-13",
-   "pushed": "2026-10-13",
+   "pushed": "2026-12-14",
    "demo": null,
    "homepage": null,
    "bilibili": [
@@ -2638,6 +2638,39 @@
    "og": "https://opengraph.githubassets.com/1/Anuraaggg881/FOR-CLAUDE-PURPOSE",
    "families": [
     "Claude"
+   ]
+  },
+  {
+   "repo": "ds4syk/world-execute-three",
+   "name": "world-execute-three",
+   "owner": "ds4syk",
+   "avatar": "https://avatars.githubusercontent.com/u/350989528?v=4",
+   "url": "https://github.com/ds4syk/world-execute-three",
+   "description": "world.execute(me); × three harnesses — 三支代码逐帧渲染的非官方同人 PV（GPT/Codex · Claude/Claude Code · Gemini/Antigravity）",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "created": "2026-12-14",
+   "pushed": "2026-12-14",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "GPT",
+    "Codex",
+    "Claude",
+    "Gemini"
+   ],
+   "maker": "ai",
+   "form": "terminal",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/ds4syk/world-execute-three",
+   "families": [
+    "GPT / Codex",
+    "Claude",
+    "Gemini"
    ]
   },
   {
@@ -3981,30 +4014,6 @@
    "form": "web",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/siliconrecycle/frederica-execute-me",
-   "families": []
-  },
-  {
-   "repo": "wyq09/ai-cases",
-   "name": "ai-cases",
-   "owner": "wyq09",
-   "avatar": "https://avatars.githubusercontent.com/u/1728841?v=4",
-   "url": "https://github.com/wyq09/ai-cases",
-   "description": "大模型案例库",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML",
-   "license": null,
-   "created": "2026-08-22",
-   "pushed": "2026-12-04",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "web",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/wyq09/ai-cases",
    "families": []
   },
   {
@@ -7068,7 +7077,7 @@
    "language": "Python",
    "license": null,
    "created": "2026-12-12",
-   "pushed": "2026-12-12",
+   "pushed": "2026-12-15",
    "demo": "https://lishuiqiao.github.io/world-execute-me/",
    "homepage": null,
    "bilibili": [],
@@ -7207,6 +7216,33 @@
    "families": []
   },
   {
+   "repo": "Tritium-33/world-execute-tangent",
+   "name": "world-execute-tangent",
+   "owner": "Tritium-33",
+   "avatar": "https://avatars.githubusercontent.com/u/131736536?v=4",
+   "url": "https://github.com/Tritium-33/world-execute-tangent",
+   "description": "相切 · A constructivist music film, procedural 3D engine and a miniature gesture Transformer",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "license": null,
+   "created": "2026-12-14",
+   "pushed": "2026-12-14",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1xCai6aE9g",
+    "BV1ecywzxEMm"
+   ],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "terminal",
+   "preview": "https://raw.githubusercontent.com/Tritium-33/world-execute-tangent/main/WE-11-cover.jpg",
+   "og": "https://opengraph.githubassets.com/1/Tritium-33/world-execute-tangent",
+   "families": []
+  },
+  {
    "repo": "liuliuliu-a11y/world-execute-me-fan-mv",
    "name": "world-execute-me-fan-mv",
    "owner": "liuliuliu-a11y",
@@ -7250,9 +7286,9 @@
    "demo": null,
    "homepage": null,
    "bilibili": [
-    "BV1mpn96UE7B",
-    "BV1ws4R6fEHh",
-    "BV1z4YW6UEER"
+    "BV1Sj4468EZz",
+    "BV1p14G65EKt",
+    "BV1qKnv6mE2E"
    ],
    "youtube": [
     "3HjPatdeal4",
@@ -7267,6 +7303,64 @@
    "og": "https://opengraph.githubassets.com/1/skitse/awesome-ai-videos",
    "families": [
     "Claude"
+   ]
+  },
+  {
+   "repo": "syc8812/world-execute-me-deepseek-mv",
+   "name": "world-execute-me-deepseek-mv",
+   "owner": "syc8812",
+   "avatar": "https://avatars.githubusercontent.com/u/141120198?v=4",
+   "url": "https://github.com/syc8812/world-execute-me-deepseek-mv",
+   "description": "DeepSeek whale-girl · unofficial non-commercial fan-made animated MV for Mili — world.execute(me);",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": null,
+   "created": "2026-12-15",
+   "pushed": "2026-12-15",
+   "demo": null,
+   "homepage": "https://github.com/syc8812/world-execute-me-deepseek-mv/releases/latest",
+   "bilibili": [
+    "BV1ds411e7df"
+   ],
+   "youtube": [],
+   "models": [
+    "DeepSeek"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/syc8812/world-execute-me-deepseek-mv",
+   "families": [
+    "DeepSeek"
+   ]
+  },
+  {
+   "repo": "ylu574983-maker/world-execute-me-gemini-4k60",
+   "name": "world-execute-me-gemini-4k60",
+   "owner": "ylu574983-maker",
+   "avatar": "https://avatars.githubusercontent.com/u/365573407?v=4",
+   "url": "https://github.com/ylu574983-maker/world-execute-me-gemini-4k60",
+   "description": "Native 4K 60fps code-rendered MV of Mili world.execute(me); by 蓝忘羽 & Gemini 4 Neon (Antigravity)",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "created": "2026-12-15",
+   "pushed": "2026-12-15",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "Gemini 4"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/ylu574983-maker/world-execute-me-gemini-4k60/main/docs/cover.jpg",
+   "og": "https://opengraph.githubassets.com/1/ylu574983-maker/world-execute-me-gemini-4k60",
+   "families": [
+    "Gemini"
    ]
   }
  ]
