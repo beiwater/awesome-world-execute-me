@@ -60,9 +60,9 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 <!-- works:start -->
 ### 网页 Web
 
-- [Unclecheng-li/AI\_Animation](https://github.com/Unclecheng-li/AI_Animation) - 本项目整理了用于生成\[炫酷 HTML 动画网页\]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别. ★ 1961；AI 模型：未注明.
+- [Unclecheng-li/AI\_Animation](https://github.com/Unclecheng-li/AI_Animation) - 本项目整理了用于生成\[炫酷 HTML 动画网页\]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别. ★ 1962；AI 模型：未注明.
 - [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) - World.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞. ★ 723；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV186pc65E68).
-- [syydaniel/awesome-code-animation](https://github.com/syydaniel/awesome-code-animation) - 按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations &amp; music videos with code, indexed by visual style. ★ 308；AI 模型：Claude Opus 5.5；[在线 demo](https://syydaniel.github.io/awesome-code-animation/)；[B站](https://www.bilibili.com/video/BV1DNxU6WEqv).
+- [syydaniel/awesome-code-animation](https://github.com/syydaniel/awesome-code-animation) - 按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations &amp; music videos with code, indexed by visual style. ★ 309；AI 模型：Claude Opus 5.5；[在线 demo](https://syydaniel.github.io/awesome-code-animation/)；[B站](https://www.bilibili.com/video/BV1DNxU6WEqv).
 - [UM7lab/world.execute.me.html](https://github.com/UM7lab/world.execute.me.html) - Song world.execute (me) ; Presented in HTML. ★ 263.
 - [HuJK/world-execute-me-mv](https://github.com/HuJK/world-execute-me-mv) - 网页形式的二创作品. ★ 70；AI 模型：Claude, GPT；[YouTube](https://www.youtube.com/watch?v=q89Eze8hYSE).
 - [FrostNovaOrg/world-execute-web](https://github.com/FrostNovaOrg/world-execute-web) - The web player for a fully code-generated music video of Mili's "world.execute (me) ;": every frame rendered live in your browser. ★ 64.
@@ -97,6 +97,7 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [takinaye8-lang/world-execute-me\_DeepSeek-GPT-Claude](https://github.com/takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude) - 网页形式的二创作品. ★ 1；AI 模型：DeepSeek, GPT, Claude.
 - [ASGM258/world-excute-me-Gemini](https://github.com/ASGM258/world-excute-me-Gemini) - 网页形式的二创作品. ★ 1；AI 模型：Gemini；[B站](https://www.bilibili.com/video/BV186pc65E68).
 - [chang-yu1/deepidle](https://github.com/chang-yu1/deepidle) - 摸鱼. ★ 1.
+- [kumu-ze/i-begin-at-three](https://github.com/kumu-ze/i-begin-at-three) - I Begin at Three · Kumuze × Codex \| A kinetic typography MV for Mili’s world.execute(me); — Canvas 2D, SVG, storyboard, prompts and character art. ★ 1；AI 模型：Codex；[B站](https://www.bilibili.com/video/BV1ZcCRzGEA3).
 - [116GWT116/world-execute-me-mv](https://github.com/116GWT116/world-execute-me-mv) - 《World.execute(me);》个人二创歌词 MV · 高炜彤 · 成片与制作工程. ★ 1.
 - [monSteRhhe/world.execute.me-PV-codeScrolling-Demo](https://github.com/monSteRhhe/world.execute.me-PV-codeScrolling-Demo) - Js/jq写的world.execute(me); PV的代码滚动. ★ 0；制作：手写；[在线 demo](https://monsterhhe.github.io/world.execute.me-PV-codeScrolling-Demo/).
 - [world-executed/world-executed.github.io](https://github.com/world-executed/world-executed.github.io) - 网页形式的二创作品. ★ 0；[在线 demo](https://world-executed.github.io/).
@@ -170,7 +171,6 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [runzhez173-ux/world-execute-me-opensky](https://github.com/runzhez173-ux/world-execute-me-opensky) - 网页形式的二创作品. ★ 0；[在线 demo](https://runzhez173-ux.github.io/world-execute-me-opensky/).
 - [Ex-sAlice/world-execute-me-mv](https://github.com/Ex-sAlice/world-execute-me-mv) - 《在场证明》第二版 · Mili – world.execute(me); 交互式 MV 源码、13 幅原画和 4K60 视频导出工具。画一笔，等它开花. ★ 0.
 - [hlpk270914/lyric-mv](https://github.com/hlpk270914/lyric-mv) - Lyric MV · 适用于 Codex 的本地音乐动画工作流，含角色定妆、歌词编排、二维与三维合成、分段渲染、审片返工和三个教学工程. ★ 0；AI 模型：Codex.
-- [kumu-ze/i-begin-at-three](https://github.com/kumu-ze/i-begin-at-three) - I Begin at Three · Kumuze × Codex \| A kinetic typography MV for Mili’s world.execute(me); — Canvas 2D, SVG, storyboard, prompts and character art. ★ 0；AI 模型：Codex；[B站](https://www.bilibili.com/video/BV1ZcCRzGEA3).
 - [syc8812/world-execute-me-deepseek-mv](https://github.com/syc8812/world-execute-me-deepseek-mv) - DeepSeek whale-girl · unofficial non-commercial fan-made animated MV for Mili — world.execute(me);. ★ 0；AI 模型：DeepSeek；[B站](https://www.bilibili.com/video/BV1ds411e7df).
 - [ylu574983-maker/world-execute-me-gemini-4k60](https://github.com/ylu574983-maker/world-execute-me-gemini-4k60) - Native 4K 60fps code-rendered MV of Mili world.execute(me); by 蓝忘羽 &amp; Gemini 4 Neon (Antigravity). ★ 0；AI 模型：Gemini 4.
 - [Transitttt/OneStroke](https://github.com/Transitttt/OneStroke) - 网页形式的二创作品. ★ 0.
