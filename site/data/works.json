@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:49:45Z",
+ "generated": "2026-12-17T13:00:13Z",
  "count": 294,
  "works": [
   {
@@ -9,8 +9,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1963,
-   "forks": 152,
+   "stars": 1964,
+   "forks": 153,
    "language": "HTML",
    "license": "MIT",
    "created": "2026-04-11",
@@ -33,8 +33,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 745,
-   "forks": 66,
+   "stars": 746,
+   "forks": 67,
    "language": "Python",
    "license": "MIT",
    "created": "2026-09-29",
@@ -65,8 +65,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 727,
-   "forks": 55,
+   "stars": 730,
+   "forks": 56,
    "language": "JavaScript",
    "license": "MIT",
    "created": "2026-10-06",
@@ -119,8 +119,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/157094672?v=4",
    "url": "https://github.com/syydaniel/awesome-code-animation",
    "description": "按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations & music videos with code, indexed by visual style",
-   "stars": 310,
-   "forks": 29,
+   "stars": 312,
+   "forks": 30,
    "language": "HTML",
    "license": "CC0-1.0",
    "created": "2026-11-03",
@@ -469,7 +469,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/8092113?v=4",
    "url": "https://github.com/SelinLee/ai-moe-atlas",
    "description": "AI character atlas and asset toolkit · 中文 / English / 日本語 · Collect existing artwork, preserve provenance, normalize assets",
-   "stars": 22,
+   "stars": 23,
    "forks": 1,
    "language": "JavaScript",
    "license": "NOASSERTION",
@@ -521,7 +521,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
    "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
    "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
-   "stars": 16,
+   "stars": 17,
    "forks": 1,
    "language": null,
    "license": "NOASSERTION",
@@ -1028,6 +1028,30 @@
    "families": []
   },
   {
+   "repo": "ITyaolin/world-execute-me-mv",
+   "name": "world-execute-me-mv",
+   "owner": "ITyaolin",
+   "avatar": "https://avatars.githubusercontent.com/u/140808798?v=4",
+   "url": "https://github.com/ITyaolin/world-execute-me-mv",
+   "description": "Terminal ASCII-art music video for Mili world.execute (me); — one C program, 49 scenes, no video files.",
+   "stars": 3,
+   "forks": 0,
+   "language": "C",
+   "license": null,
+   "created": "2026-09-28",
+   "pushed": "2026-09-28",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "terminal",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/ITyaolin/world-execute-me-mv",
+   "families": []
+  },
+  {
    "repo": "eugenewang5425/world-execute-me",
    "name": "world-execute-me",
    "owner": "eugenewang5425",
@@ -1204,34 +1228,6 @@
    ]
   },
   {
-   "repo": "ruziniuuuuu/awesome-hajimi",
-   "name": "awesome-hajimi",
-   "owner": "ruziniuuuuu",
-   "avatar": "https://avatars.githubusercontent.com/u/54934297?v=4",
-   "url": "https://github.com/ruziniuuuuu/awesome-hajimi",
-   "description": "A collection of hajimi (哈基米 in Chinese) on the Internet.",
-   "stars": 2,
-   "forks": 0,
-   "language": "Python",
-   "license": null,
-   "created": "2025-07-04",
-   "pushed": "2026-12-16",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [
-    "BV1qDmSzME7K",
-    "BV1msmmz7E4d",
-    "BV1hommzxEiJ"
-   ],
-   "youtube": [],
-   "models": [],
-   "maker": "unknown",
-   "form": "code",
-   "preview": "https://raw.githubusercontent.com/ruziniuuuuu/awesome-hajimi/main/assets/covers/BV1qDmSzME7K.jpg",
-   "og": "https://opengraph.githubassets.com/1/ruziniuuuuu/awesome-hajimi",
-   "families": []
-  },
-  {
    "repo": "chaxiteamat/word-execute-me",
    "name": "word-execute-me",
    "owner": "chaxiteamat",
@@ -1291,7 +1287,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1301,30 +1297,6 @@
    "form": "code",
    "preview": "https://opengraph.githubassets.com/1/deepseek-ai/deepseek-harness",
    "og": "https://opengraph.githubassets.com/1/Harris1121/awesome-deepseek-harness",
-   "families": []
-  },
-  {
-   "repo": "ITyaolin/world-execute-me-mv",
-   "name": "world-execute-me-mv",
-   "owner": "ITyaolin",
-   "avatar": "https://avatars.githubusercontent.com/u/140808798?v=4",
-   "url": "https://github.com/ITyaolin/world-execute-me-mv",
-   "description": "Terminal ASCII-art music video for Mili world.execute (me); — one C program, 49 scenes, no video files.",
-   "stars": 2,
-   "forks": 0,
-   "language": "C",
-   "license": null,
-   "created": "2026-09-28",
-   "pushed": "2026-09-28",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "unknown",
-   "form": "terminal",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/ITyaolin/world-execute-me-mv",
    "families": []
   },
   {
@@ -2577,6 +2549,34 @@
    ]
   },
   {
+   "repo": "OiCkilL/gemini-neon-world-execute-me",
+   "name": "gemini-neon-world-execute-me",
+   "owner": "OiCkilL",
+   "avatar": "https://avatars.githubusercontent.com/u/613988?v=4",
+   "url": "https://github.com/OiCkilL/gemini-neon-world-execute-me",
+   "description": "Gemini Neon 眼中的 world.execute(me); — 纯终端 24-bit TrueColor ASCII / Braille 字符动画 MV (macOS / Linux / Windows)",
+   "stars": 1,
+   "forks": 1,
+   "language": "Python",
+   "license": "MIT",
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "Gemini"
+   ],
+   "maker": "ai",
+   "form": "terminal",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/OiCkilL/gemini-neon-world-execute-me",
+   "families": [
+    "Gemini"
+   ]
+  },
+  {
    "repo": "takinaye8-lang/world-execute-me_DeepSeek-GPT-Claude",
    "name": "world-execute-me_DeepSeek-GPT-Claude",
    "owner": "takinaye8-lang",
@@ -2791,7 +2791,7 @@
    "language": "JavaScript",
    "license": null,
    "created": "2026-12-16",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -2799,7 +2799,7 @@
    "models": [],
    "maker": "unknown",
    "form": "web",
-   "preview": null,
+   "preview": "https://raw.githubusercontent.com/116GWT116/world-execute-me-mv/main/images/cover.jpg",
    "og": "https://opengraph.githubassets.com/1/116GWT116/world-execute-me-mv",
    "families": []
   },
@@ -6927,34 +6927,6 @@
    "families": []
   },
   {
-   "repo": "OiCkilL/gemini-neon-world-execute-me",
-   "name": "gemini-neon-world-execute-me",
-   "owner": "OiCkilL",
-   "avatar": "https://avatars.githubusercontent.com/u/613988?v=4",
-   "url": "https://github.com/OiCkilL/gemini-neon-world-execute-me",
-   "description": "Gemini Neon 眼中的 world.execute(me); — 纯终端 24-bit TrueColor ASCII / Braille 字符动画 MV (macOS / Linux / Windows)",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "license": "MIT",
-   "created": "2026-11-27",
-   "pushed": "2026-11-27",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [
-    "Gemini"
-   ],
-   "maker": "ai",
-   "form": "terminal",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/OiCkilL/gemini-neon-world-execute-me",
-   "families": [
-    "Gemini"
-   ]
-  },
-  {
    "repo": "91xingod/world-execute-me-kimi",
    "name": "world-execute-me-kimi",
    "owner": "91xingod",
@@ -7369,6 +7341,41 @@
    "preview": "https://raw.githubusercontent.com/liuliuliu-a11y/world-execute-me-fan-mv/main/docs/sea.jpg",
    "og": "https://opengraph.githubassets.com/1/liuliuliu-a11y/world-execute-me-fan-mv",
    "families": []
+  },
+  {
+   "repo": "skitse/awesome-ai-videos",
+   "name": "awesome-ai-videos",
+   "owner": "skitse",
+   "avatar": "https://avatars.githubusercontent.com/u/66901934?v=4",
+   "url": "https://github.com/skitse/awesome-ai-videos",
+   "description": "用 AI 和代码做视频的开源仓库，带评分 · A scored list of repos for making videos with AI coding agents",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "license": "CC0-1.0",
+   "created": "2026-12-14",
+   "pushed": "2026-12-14",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1Sj4468EZz",
+    "BV1p14G65EKt",
+    "BV1qKnv6mE2E"
+   ],
+   "youtube": [
+    "3HjPatdeal4",
+    "HwTq25rbjhs"
+   ],
+   "models": [
+    "Claude Opus 5.5"
+   ],
+   "maker": "ai",
+   "form": "video",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/skitse/awesome-ai-videos",
+   "families": [
+    "Claude"
+   ]
   },
   {
    "repo": "hlpk270914/lyric-mv",
