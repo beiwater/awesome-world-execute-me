@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:00:13Z",
+ "generated": "2026-12-17T22:03:39Z",
  "count": 294,
  "works": [
   {
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1964,
+   "stars": 1967,
    "forks": 153,
    "language": "HTML",
    "license": "MIT",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 746,
+   "stars": 747,
    "forks": 67,
    "language": "Python",
    "license": "MIT",
@@ -65,7 +65,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 730,
+   "stars": 734,
    "forks": 56,
    "language": "JavaScript",
    "license": "MIT",
@@ -730,7 +730,7 @@
    "language": null,
    "license": "CC0-1.0",
    "created": "2026-09-24",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -6476,30 +6476,6 @@
    "families": []
   },
   {
-   "repo": "lqx211/JadenScript",
-   "name": "JadenScript",
-   "owner": "lqx211",
-   "avatar": "https://avatars.githubusercontent.com/u/99577888?v=4",
-   "url": "https://github.com/lqx211/JadenScript",
-   "description": "Make Scratch (TurboWarp) blocks into codes which is losslessly reversible, and make Scratch AI-coding being possible (and proofed).",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "license": "MIT",
-   "created": "2026-11-04",
-   "pushed": "2026-12-11",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "terminal",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/lqx211/JadenScript",
-   "families": []
-  },
-  {
    "repo": "Sanit819/KI-MV-Remake-Projekt",
    "name": "KI-MV-Remake-Projekt",
    "owner": "Sanit819",
@@ -6890,7 +6866,7 @@
    "language": null,
    "license": "NOASSERTION",
    "created": "2026-11-24",
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-17",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -6914,7 +6890,7 @@
    "language": null,
    "license": null,
    "created": "2026-11-27",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7343,41 +7319,6 @@
    "families": []
   },
   {
-   "repo": "skitse/awesome-ai-videos",
-   "name": "awesome-ai-videos",
-   "owner": "skitse",
-   "avatar": "https://avatars.githubusercontent.com/u/66901934?v=4",
-   "url": "https://github.com/skitse/awesome-ai-videos",
-   "description": "用 AI 和代码做视频的开源仓库，带评分 · A scored list of repos for making videos with AI coding agents",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "license": "CC0-1.0",
-   "created": "2026-12-14",
-   "pushed": "2026-12-14",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [
-    "BV1Sj4468EZz",
-    "BV1p14G65EKt",
-    "BV1qKnv6mE2E"
-   ],
-   "youtube": [
-    "3HjPatdeal4",
-    "HwTq25rbjhs"
-   ],
-   "models": [
-    "Claude Opus 5.5"
-   ],
-   "maker": "ai",
-   "form": "video",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/skitse/awesome-ai-videos",
-   "families": [
-    "Claude"
-   ]
-  },
-  {
    "repo": "hlpk270914/lyric-mv",
    "name": "lyric-mv",
    "owner": "hlpk270914",
@@ -7535,6 +7476,57 @@
    "form": "web",
    "preview": "https://raw.githubusercontent.com/Transitttt/OneStroke/main/docs/cover.jpg",
    "og": "https://opengraph.githubassets.com/1/Transitttt/OneStroke",
+   "families": []
+  },
+  {
+   "repo": "aoang-git/aoang-world.execute-me-",
+   "name": "aoang-world.execute-me-",
+   "owner": "aoang-git",
+   "avatar": "https://avatars.githubusercontent.com/u/246050508?v=4",
+   "url": "https://github.com/aoang-git/aoang-world.execute-me-",
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": null,
+   "created": "2026-12-17",
+   "pushed": "2026-12-17",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "web",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/aoang-git/aoang-world.execute-me-",
+   "families": []
+  },
+  {
+   "repo": "brian19109/world.ask-me-",
+   "name": "world.ask-me-",
+   "owner": "brian19109",
+   "avatar": "https://avatars.githubusercontent.com/u/104297865?v=4",
+   "url": "https://github.com/brian19109/world.ask-me-",
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "created": "2026-12-17",
+   "pushed": "2026-12-17",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1xCai6aE9g",
+    "BV1ecywzxEMm"
+   ],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/brian19109/world.ask-me-/main/docs/frames/cover.jpg",
+   "og": "https://opengraph.githubassets.com/1/brian19109/world.ask-me-",
    "families": []
   }
  ]
