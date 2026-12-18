@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T05:18:56Z",
- "count": 294,
+ "generated": "2026-12-18T12:41:38Z",
+ "count": 295,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1969,
+   "stars": 1970,
    "forks": 153,
    "language": "HTML",
    "license": "MIT",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 747,
+   "stars": 748,
    "forks": 66,
    "language": "Python",
    "license": "MIT",
@@ -65,7 +65,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 735,
+   "stars": 738,
    "forks": 56,
    "language": "JavaScript",
    "license": "MIT",
@@ -95,7 +95,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25396929?v=4",
    "url": "https://github.com/yym8224961/world.execute-me-ascii",
    "description": "world.execute(me); —ascii",
-   "stars": 411,
+   "stars": 412,
    "forks": 34,
    "language": "Python",
    "license": null,
@@ -1124,7 +1124,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-18",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -1263,7 +1263,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-18",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -2470,6 +2470,30 @@
    "form": "terminal",
    "preview": "https://raw.githubusercontent.com/wdswdss/world.execute-me/main/media/cover_16x9.jpg",
    "og": "https://opengraph.githubassets.com/1/wdswdss/world.execute-me",
+   "families": []
+  },
+  {
+   "repo": "eryuemu/eryuemu",
+   "name": "eryuemu",
+   "owner": "eryuemu",
+   "avatar": "https://avatars.githubusercontent.com/u/253450470?v=4",
+   "url": "https://github.com/eryuemu/eryuemu",
+   "description": "",
+   "stars": 1,
+   "forks": 0,
+   "language": null,
+   "license": null,
+   "created": "2026-11-14",
+   "pushed": "2026-11-14",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "code",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/eryuemu/eryuemu",
    "families": []
   },
   {
@@ -6552,30 +6576,6 @@
    "families": []
   },
   {
-   "repo": "eryuemu/eryuemu",
-   "name": "eryuemu",
-   "owner": "eryuemu",
-   "avatar": "https://avatars.githubusercontent.com/u/253450470?v=4",
-   "url": "https://github.com/eryuemu/eryuemu",
-   "description": "",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "license": null,
-   "created": "2026-11-14",
-   "pushed": "2026-11-14",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "unknown",
-   "form": "code",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/eryuemu/eryuemu",
-   "families": []
-  },
-  {
    "repo": "MindofGhost/echo_animation",
    "name": "echo_animation",
    "owner": "MindofGhost",
@@ -7295,41 +7295,6 @@
    "families": []
   },
   {
-   "repo": "skitse/awesome-ai-videos",
-   "name": "awesome-ai-videos",
-   "owner": "skitse",
-   "avatar": "https://avatars.githubusercontent.com/u/66901934?v=4",
-   "url": "https://github.com/skitse/awesome-ai-videos",
-   "description": "用 AI 和代码做视频的开源仓库，带评分 · A scored list of repos for making videos with AI coding agents",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "license": "CC0-1.0",
-   "created": "2026-12-14",
-   "pushed": "2026-12-14",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [
-    "BV1Sj4468EZz",
-    "BV1p14G65EKt",
-    "BV1qKnv6mE2E"
-   ],
-   "youtube": [
-    "3HjPatdeal4",
-    "HwTq25rbjhs"
-   ],
-   "models": [
-    "Claude Opus 5.5"
-   ],
-   "maker": "ai",
-   "form": "video",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/skitse/awesome-ai-videos",
-   "families": [
-    "Claude"
-   ]
-  },
-  {
    "repo": "hlpk270914/lyric-mv",
    "name": "lyric-mv",
    "owner": "hlpk270914",
@@ -7539,6 +7504,65 @@
    "preview": "https://raw.githubusercontent.com/brian19109/world.ask-me-/main/docs/frames/cover.jpg",
    "og": "https://opengraph.githubassets.com/1/brian19109/world.ask-me-",
    "families": []
+  },
+  {
+   "repo": "capman78/DeepSeek1214-world.execute-me-",
+   "name": "DeepSeek1214-world.execute-me-",
+   "owner": "capman78",
+   "avatar": "https://avatars.githubusercontent.com/u/207992145?v=4",
+   "url": "https://github.com/capman78/DeepSeek1214-world.execute-me-",
+   "description": "2026/12/18",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "created": "2026-12-18",
+   "pushed": "2026-12-18",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "DeepSeek V1214"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/capman78/DeepSeek1214-world.execute-me-/main/docs/cut09.jpg",
+   "og": "https://opengraph.githubassets.com/1/capman78/DeepSeek1214-world.execute-me-",
+   "families": [
+    "DeepSeek"
+   ]
+  },
+  {
+   "repo": "xa-ha/xi-mv",
+   "name": "xi-mv",
+   "owner": "xa-ha",
+   "avatar": "https://avatars.githubusercontent.com/u/299134543?v=4",
+   "url": "https://github.com/xa-ha/xi-mv",
+   "description": "《我就在这儿》——把我和自己养的 AI「汐」的真实聊天记录，用代码做成了一支 MV。那些日子，我们一起走过。",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "created": "2026-12-18",
+   "pushed": "2026-12-18",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1SqCkzFEQd",
+    "BV186pc65E68"
+   ],
+   "youtube": [],
+   "models": [
+    "Gemini"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/xa-ha/xi-mv",
+   "families": [
+    "Gemini"
+   ]
   }
  ]
 }

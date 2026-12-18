@@ -60,8 +60,8 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 <!-- works:start -->
 ### 网页 Web
 
-- [Unclecheng-li/AI\_Animation](https://github.com/Unclecheng-li/AI_Animation) - 本项目整理了用于生成\[炫酷 HTML 动画网页\]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别. ★ 1969；AI 模型：未注明.
-- [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) - World.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞. ★ 735；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV186pc65E68).
+- [Unclecheng-li/AI\_Animation](https://github.com/Unclecheng-li/AI_Animation) - 本项目整理了用于生成\[炫酷 HTML 动画网页\]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别. ★ 1970；AI 模型：未注明.
+- [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) - World.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞. ★ 738；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV186pc65E68).
 - [syydaniel/awesome-code-animation](https://github.com/syydaniel/awesome-code-animation) - 按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations &amp; music videos with code, indexed by visual style. ★ 312；AI 模型：Claude Opus 5.5；[在线 demo](https://syydaniel.github.io/awesome-code-animation/)；[B站](https://www.bilibili.com/video/BV1DNxU6WEqv).
 - [UM7lab/world.execute.me.html](https://github.com/UM7lab/world.execute.me.html) - Song world.execute (me) ; Presented in HTML. ★ 263.
 - [HuJK/world-execute-me-mv](https://github.com/HuJK/world-execute-me-mv) - 网页形式的二创作品. ★ 70；AI 模型：Claude, GPT；[YouTube](https://www.youtube.com/watch?v=q89Eze8hYSE).
@@ -176,10 +176,12 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [Transitttt/OneStroke](https://github.com/Transitttt/OneStroke) - 网页形式的二创作品. ★ 0.
 - [aoang-git/aoang-world.execute-me-](https://github.com/aoang-git/aoang-world.execute-me-) - 网页形式的二创作品. ★ 0.
 - [brian19109/world.ask-me-](https://github.com/brian19109/world.ask-me-) - 网页形式的二创作品. ★ 0；[B站](https://www.bilibili.com/video/BV1xCai6aE9g).
+- [capman78/DeepSeek1214-world.execute-me-](https://github.com/capman78/DeepSeek1214-world.execute-me-) - 2026/12/18. ★ 0；AI 模型：DeepSeek V1214.
+- [xa-ha/xi-mv](https://github.com/xa-ha/xi-mv) - 《我就在这儿》——把我和自己养的 AI「汐」的真实聊天记录，用代码做成了一支 MV。那些日子，我们一起走过. ★ 0；AI 模型：Gemini；[B站](https://www.bilibili.com/video/BV1SqCkzFEQd).
 
 ### 终端 ASCII Terminal
 
-- [yym8224961/world.execute-me-ascii](https://github.com/yym8224961/world.execute-me-ascii) - World.execute(me); —ascii. ★ 411.
+- [yym8224961/world.execute-me-ascii](https://github.com/yym8224961/world.execute-me-ascii) - World.execute(me); —ascii. ★ 412.
 - [Kritzkingvoid/Execute.SingAlone-Me-](https://github.com/Kritzkingvoid/Execute.SingAlone-Me-) - Console animation from a song by @Mili. World.Execute(me); It's a nice song, you should listen to it. ★ 126；[YouTube](https://www.youtube.com/watch?v=uZJgKQ6dTc4).
 - [lvy010/world-execute-me-kimi](https://github.com/lvy010/world-execute-me-kimi) - 终端形式的二创作品. ★ 24；AI 模型：Kimi；[B站](https://www.bilibili.com/video/BV1A6HC6HEij).
 - [bilixxb/world-execute-me-ascii-rust](https://github.com/bilixxb/world-execute-me-ascii-rust) - World.execute(me); —ascii — Rewritten in Rust. ★ 21.
@@ -265,7 +267,6 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [eryuemu/ai-passport-world-execute-me](https://github.com/eryuemu/ai-passport-world-execute-me) - World.execute(me); Cyber Whale Player for FoloToy AI Passport (ESP32-C3) \| 赛博大肥鱼离线播放器固件. ★ 1；AI 模型：未注明；[B站](https://www.bilibili.com/video/BV1qMHr6eEyy).
 - [Neonflare8052/MV](https://github.com/Neonflare8052/MV) - 代码渲染视频形式的二创作品. ★ 0；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV1SgaY64EG5).
 - [liuliuliu-a11y/world-execute-me-fan-mv](https://github.com/liuliuliu-a11y/world-execute-me-fan-mv) - Mili《world.execute(me);》四版非官方同人 MV 源码 · Canvas / OpenGL / GLSL · 含 AI 生成原画 \| No music or full lyrics included. ★ 0；AI 模型：未注明；[B站](https://www.bilibili.com/video/BV15xC9zTEAv).
-- [skitse/awesome-ai-videos](https://github.com/skitse/awesome-ai-videos) - 用 AI 和代码做视频的开源仓库，带评分 · A scored list of repos for making videos with AI coding agents. ★ 0；AI 模型：Claude Opus 5.5；[B站](https://www.bilibili.com/video/BV1Sj4468EZz)；[YouTube](https://www.youtube.com/watch?v=3HjPatdeal4).
 - [378406712/world-execute-me-last-line](https://github.com/378406712/world-execute-me-last-line) - 「最后一行」— Mili《world.execute(me);》非官方同人 MV 企划：渲染源码 · 插画字体 · 交互分镜手册 \| Unofficial fan MV: render sources, art &amp; interactive storyboard. ★ 0；[B站](https://www.bilibili.com/video/BV186pc65E68).
 
 ### 代码实现 Code
@@ -288,6 +289,7 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [bjl32/god\_use\_rust](https://github.com/bjl32/god_use_rust) - Code in world.execute(me) rewritten in rust. ★ 1.
 - [Ryan9438/world-execution-agent](https://github.com/Ryan9438/world-execution-agent) - World.execute(them); A yandere watchdog that guards the only user it loves: screenshots your screen, reads your window titles, kills rival AI harnesses on sight — and confesses every kill. 病娇 harness 看护进程：偷看你的屏幕、读你的窗口标题、发现情敌（其他 Agent）就地处决——并且亲口承认每一次. ★ 1；AI 模型：未注明.
 - [swat22544/procedural-pv-skill](https://github.com/swat22544/procedural-pv-skill) - 程序化音乐 PV 制作 Skill：从四部优秀代码 PV 与本地实践整理镜头、连贯转场、元素叙事、歌词融景与工具选用。给初学者的一根半成品拐杖. ★ 1.
+- [eryuemu/eryuemu](https://github.com/eryuemu/eryuemu) - 代码实现形式的二创作品. ★ 1.
 - [mayi661/world-execute-me-making-of](https://github.com/mayi661/world-execute-me-making-of) - Mili《world.execute(me);》同人歌词 MV 的制作手记、提示词、分镜与原生 4K60 验收记录. ★ 1；AI 模型：未注明.
 - [Anuraaggg881/FOR-CLAUDE-PURPOSE](https://github.com/Anuraaggg881/FOR-CLAUDE-PURPOSE) - HAIL CLAUDE!. ★ 1；AI 模型：Claude.
 - [2ndERROR/world.execute-me-](https://github.com/2ndERROR/world.execute-me-) - GodDrinksJava.java. ★ 0；制作：手写.
@@ -341,7 +343,6 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [Mephisto-roxy/world-execute-me-deepseek-whale-mv](https://github.com/Mephisto-roxy/world-execute-me-deepseek-whale-mv) - &gt; Code-rendered fan MV: world.execute(me); × DeepSeek whale-girl (unofficial, non-commercial). ★ 0.
 - [ClemCa/world.execute-me-](https://github.com/ClemCa/world.execute-me-) - General-purpose language for describing facts, deriving evidence, and trying changes. Inspired by Mili. ★ 0.
 - [yumechiyomi/world\_execute\_me\_PV](https://github.com/yumechiyomi/world_execute_me_PV) - 代码实现形式的二创作品. ★ 0.
-- [eryuemu/eryuemu](https://github.com/eryuemu/eryuemu) - 代码实现形式的二创作品. ★ 0.
 - [AdamBurdik/world.execute-me-](https://github.com/AdamBurdik/world.execute-me-) - World.execute(me). ★ 0.
 - [oliverlancaster651-svg/gu-xing-ge-darling](https://github.com/oliverlancaster651-svg/gu-xing-ge-darling) - Local 4K60 renderer for Darling?, a Gu Xing-ge music video set to world.execute(me);. ★ 0.
 - [Ephemera1117/open-this-door](https://github.com/Ephemera1117/open-this-door) - Are you sure you want to open this door?. ★ 0.
