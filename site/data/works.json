@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:03:39Z",
+ "generated": "2026-12-18T05:18:56Z",
  "count": 294,
  "works": [
   {
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1967,
+   "stars": 1969,
    "forks": 153,
    "language": "HTML",
    "license": "MIT",
@@ -34,7 +34,7 @@
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
    "stars": 747,
-   "forks": 67,
+   "forks": 66,
    "language": "Python",
    "license": "MIT",
    "created": "2026-09-29",
@@ -65,7 +65,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 734,
+   "stars": 735,
    "forks": 56,
    "language": "JavaScript",
    "license": "MIT",
@@ -474,7 +474,7 @@
    "language": "JavaScript",
    "license": "NOASSERTION",
    "created": "2026-09-27",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-18",
    "demo": "https://selinlee.github.io/ai-moe-atlas/",
    "homepage": "https://selinlee.github.io/ai-moe-atlas/",
    "bilibili": [
@@ -819,30 +819,6 @@
    "form": "code",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/ProbiusOfficial/world.execute.me",
-   "families": []
-  },
-  {
-   "repo": "MoYoez/MoYoez",
-   "name": "MoYoez",
-   "owner": "MoYoez",
-   "avatar": "https://avatars.githubusercontent.com/u/30306672?v=4",
-   "url": "https://github.com/MoYoez/MoYoez",
-   "description": "",
-   "stars": 6,
-   "forks": 0,
-   "language": "HTML",
-   "license": null,
-   "created": "2021-12-13",
-   "pushed": "2026-12-17",
-   "demo": "mo-yoez.vercel.app",
-   "homepage": "mo-yoez.vercel.app",
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "human",
-   "form": "web",
-   "preview": "https://base.lemonkoi.one/img_service/ec43126fgy1go7lc9ta0bj22bc1awkjr.jpg",
-   "og": "https://opengraph.githubassets.com/1/MoYoez/MoYoez",
    "families": []
   },
   {
@@ -2839,7 +2815,7 @@
    "language": null,
    "license": null,
    "created": "2020-09-24",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-18",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7317,6 +7293,41 @@
    "preview": "https://raw.githubusercontent.com/liuliuliu-a11y/world-execute-me-fan-mv/main/docs/sea.jpg",
    "og": "https://opengraph.githubassets.com/1/liuliuliu-a11y/world-execute-me-fan-mv",
    "families": []
+  },
+  {
+   "repo": "skitse/awesome-ai-videos",
+   "name": "awesome-ai-videos",
+   "owner": "skitse",
+   "avatar": "https://avatars.githubusercontent.com/u/66901934?v=4",
+   "url": "https://github.com/skitse/awesome-ai-videos",
+   "description": "用 AI 和代码做视频的开源仓库，带评分 · A scored list of repos for making videos with AI coding agents",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "license": "CC0-1.0",
+   "created": "2026-12-14",
+   "pushed": "2026-12-14",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1Sj4468EZz",
+    "BV1p14G65EKt",
+    "BV1qKnv6mE2E"
+   ],
+   "youtube": [
+    "3HjPatdeal4",
+    "HwTq25rbjhs"
+   ],
+   "models": [
+    "Claude Opus 5.5"
+   ],
+   "maker": "ai",
+   "form": "video",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/skitse/awesome-ai-videos",
+   "families": [
+    "Claude"
+   ]
   },
   {
    "repo": "hlpk270914/lyric-mv",
