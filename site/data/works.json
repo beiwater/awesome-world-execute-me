@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T05:07:25Z",
- "count": 297,
+ "generated": "2026-12-19T12:01:36Z",
+ "count": 298,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1972,
+   "stars": 1976,
    "forks": 153,
    "language": "HTML",
    "license": "MIT",
@@ -65,7 +65,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 743,
+   "stars": 745,
    "forks": 56,
    "language": "JavaScript",
    "license": "MIT",
@@ -474,7 +474,7 @@
    "language": "JavaScript",
    "license": "NOASSERTION",
    "created": "2026-09-27",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-19",
    "demo": "https://selinlee.github.io/ai-moe-atlas/",
    "homepage": "https://selinlee.github.io/ai-moe-atlas/",
    "bilibili": [
@@ -1124,7 +1124,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-19",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -1204,6 +1204,34 @@
    ]
   },
   {
+   "repo": "ruziniuuuuu/awesome-hajimi",
+   "name": "awesome-hajimi",
+   "owner": "ruziniuuuuu",
+   "avatar": "https://avatars.githubusercontent.com/u/54934297?v=4",
+   "url": "https://github.com/ruziniuuuuu/awesome-hajimi",
+   "description": "A collection of hajimi (哈基米 in Chinese) on the Internet.",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "license": null,
+   "created": "2025-07-04",
+   "pushed": "2026-12-19",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1ZbUVz6E1J",
+    "BV1aCUVzcE8S",
+    "BV1HcU5zUE4u"
+   ],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "code",
+   "preview": "https://raw.githubusercontent.com/ruziniuuuuu/awesome-hajimi/main/assets/covers/BV1ZbUVz6E1J.jpg",
+   "og": "https://opengraph.githubassets.com/1/ruziniuuuuu/awesome-hajimi",
+   "families": []
+  },
+  {
    "repo": "chaxiteamat/word-execute-me",
    "name": "word-execute-me",
    "owner": "chaxiteamat",
@@ -1263,7 +1291,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-19",
    "demo": null,
    "homepage": null,
    "bilibili": [],
