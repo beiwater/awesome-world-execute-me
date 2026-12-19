@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:58:46Z",
+ "generated": "2026-12-19T05:07:25Z",
  "count": 297,
  "works": [
   {
@@ -65,7 +65,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 744,
+   "stars": 743,
    "forks": 56,
    "language": "JavaScript",
    "license": "MIT",
@@ -1326,6 +1326,32 @@
    "families": []
   },
   {
+   "repo": "MIMISAMA156/world-execute-ascii-crt",
+   "name": "world-execute-ascii-crt",
+   "owner": "MIMISAMA156",
+   "avatar": "https://avatars.githubusercontent.com/u/230704418?v=4",
+   "url": "https://github.com/MIMISAMA156/world-execute-ascii-crt",
+   "description": "Windows ASCII / CRT terminal player for world.execute(me); with native PCM audio sync, portable Windows Terminal setup and Chinese documentation.",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "license": "MIT",
+   "created": "2026-10-04",
+   "pushed": "2026-10-04",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1Jwhy6BEMJ"
+   ],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "terminal",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/MIMISAMA156/world-execute-ascii-crt",
+   "families": []
+  },
+  {
    "repo": "ZioyeaMu/world.execute-me",
    "name": "world.execute-me",
    "owner": "ZioyeaMu",
@@ -2032,32 +2058,6 @@
    "form": "video",
    "preview": "https://raw.githubusercontent.com/eryuemu/ai-passport-world-execute-me/main/docs/images/cover_hd.png",
    "og": "https://opengraph.githubassets.com/1/eryuemu/ai-passport-world-execute-me",
-   "families": []
-  },
-  {
-   "repo": "MIMISAMA156/world-execute-ascii-crt",
-   "name": "world-execute-ascii-crt",
-   "owner": "MIMISAMA156",
-   "avatar": "https://avatars.githubusercontent.com/u/230704418?v=4",
-   "url": "https://github.com/MIMISAMA156/world-execute-ascii-crt",
-   "description": "Windows ASCII / CRT terminal player for world.execute(me); with native PCM audio sync, portable Windows Terminal setup and Chinese documentation.",
-   "stars": 1,
-   "forks": 0,
-   "language": "Python",
-   "license": "MIT",
-   "created": "2026-10-04",
-   "pushed": "2026-10-04",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [
-    "BV1Jwhy6BEMJ"
-   ],
-   "youtube": [],
-   "models": [],
-   "maker": "unknown",
-   "form": "terminal",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/MIMISAMA156/world-execute-ascii-crt",
    "families": []
   },
   {
@@ -2839,7 +2839,7 @@
    "language": null,
    "license": null,
    "created": "2020-09-24",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-19",
    "demo": null,
    "homepage": null,
    "bilibili": [],
