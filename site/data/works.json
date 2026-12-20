@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:16:22Z",
+ "generated": "2026-12-20T04:57:41Z",
  "count": 298,
  "works": [
   {
@@ -119,7 +119,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/157094672?v=4",
    "url": "https://github.com/syydaniel/awesome-code-animation",
    "description": "按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations & music videos with code, indexed by visual style",
-   "stars": 314,
+   "stars": 315,
    "forks": 30,
    "language": "HTML",
    "license": "CC0-1.0",
@@ -252,7 +252,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/15907444?v=4",
    "url": "https://github.com/HuJK/world-execute-me-mv",
    "description": "",
-   "stars": 70,
+   "stars": 71,
    "forks": 8,
    "language": "TypeScript",
    "license": null,
@@ -1586,6 +1586,36 @@
    "families": []
   },
   {
+   "repo": "kumu-ze/i-begin-at-three",
+   "name": "i-begin-at-three",
+   "owner": "kumu-ze",
+   "avatar": "https://avatars.githubusercontent.com/u/195470117?v=4",
+   "url": "https://github.com/kumu-ze/i-begin-at-three",
+   "description": "I Begin at Three · Kumuze × Codex | A kinetic typography MV for Mili’s world.execute(me); — Canvas 2D, SVG, storyboard, prompts and character art.",
+   "stars": 2,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "created": "2026-12-15",
+   "pushed": "2026-12-16",
+   "demo": null,
+   "homepage": "https://www.bilibili.com/video/BV1ZcCRzGEA3/",
+   "bilibili": [
+    "BV1ZcCRzGEA3"
+   ],
+   "youtube": [],
+   "models": [
+    "Codex"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/kumu-ze/i-begin-at-three/main/docs/title.gif",
+   "og": "https://opengraph.githubassets.com/1/kumu-ze/i-begin-at-three",
+   "families": [
+    "GPT / Codex"
+   ]
+  },
+  {
    "repo": "Algeran-iw/WorldExecute",
    "name": "WorldExecute",
    "owner": "Algeran-iw",
@@ -2778,36 +2808,6 @@
    ]
   },
   {
-   "repo": "kumu-ze/i-begin-at-three",
-   "name": "i-begin-at-three",
-   "owner": "kumu-ze",
-   "avatar": "https://avatars.githubusercontent.com/u/195470117?v=4",
-   "url": "https://github.com/kumu-ze/i-begin-at-three",
-   "description": "I Begin at Three · Kumuze × Codex | A kinetic typography MV for Mili’s world.execute(me); — Canvas 2D, SVG, storyboard, prompts and character art.",
-   "stars": 1,
-   "forks": 0,
-   "language": "JavaScript",
-   "license": "MIT",
-   "created": "2026-12-15",
-   "pushed": "2026-12-16",
-   "demo": null,
-   "homepage": "https://www.bilibili.com/video/BV1ZcCRzGEA3/",
-   "bilibili": [
-    "BV1ZcCRzGEA3"
-   ],
-   "youtube": [],
-   "models": [
-    "Codex"
-   ],
-   "maker": "ai",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/kumu-ze/i-begin-at-three/main/docs/title.gif",
-   "og": "https://opengraph.githubassets.com/1/kumu-ze/i-begin-at-three",
-   "families": [
-    "GPT / Codex"
-   ]
-  },
-  {
    "repo": "116GWT116/world-execute-me-mv",
    "name": "world-execute-me-mv",
    "owner": "116GWT116",
@@ -2819,7 +2819,7 @@
    "language": "JavaScript",
    "license": null,
    "created": "2026-12-16",
-   "pushed": "2026-12-19",
+   "pushed": "2026-12-20",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -2827,7 +2827,7 @@
    "models": [],
    "maker": "unknown",
    "form": "web",
-   "preview": "https://raw.githubusercontent.com/116GWT116/world-execute-me-mv/main/images/cover.jpg",
+   "preview": null,
    "og": "https://opengraph.githubassets.com/1/116GWT116/world-execute-me-mv",
    "families": []
   },
@@ -2867,7 +2867,7 @@
    "language": null,
    "license": null,
    "created": "2020-09-24",
-   "pushed": "2026-12-19",
+   "pushed": "2026-12-20",
    "demo": null,
    "homepage": null,
    "bilibili": [],
