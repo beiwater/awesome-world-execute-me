@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T13:59:02Z",
+ "generated": "2026-12-22T23:04:32Z",
  "count": 300,
  "works": [
   {
@@ -10,7 +10,7 @@
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
    "stars": 1982,
-   "forks": 154,
+   "forks": 155,
    "language": "HTML",
    "license": "MIT",
    "created": "2026-04-11",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 755,
+   "stars": 756,
    "forks": 58,
    "language": "JavaScript",
    "license": "MIT",
@@ -95,7 +95,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25396929?v=4",
    "url": "https://github.com/yym8224961/world.execute-me-ascii",
    "description": "world.execute(me); —ascii",
-   "stars": 413,
+   "stars": 414,
    "forks": 33,
    "language": "Python",
    "license": null,
@@ -119,7 +119,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/172923325?v=4",
    "url": "https://github.com/UM7lab/world.execute.me.html",
    "description": "Song world.execute (me) ; Presented in HTML",
-   "stars": 263,
+   "stars": 264,
    "forks": 50,
    "language": "HTML",
    "license": "MIT",
@@ -491,7 +491,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
    "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
    "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
-   "stars": 19,
+   "stars": 20,
    "forks": 2,
    "language": null,
    "license": "NOASSERTION",
@@ -639,6 +639,37 @@
    ]
   },
   {
+   "repo": "coolbat/awesome-opus-5.5-usecase",
+   "name": "awesome-opus-5.5-usecase",
+   "owner": "coolbat",
+   "avatar": "https://avatars.githubusercontent.com/u/26573413?v=4",
+   "url": "https://github.com/coolbat/awesome-opus-5.5-usecase",
+   "description": "Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN.",
+   "stars": 10,
+   "forks": 3,
+   "language": null,
+   "license": "CC0-1.0",
+   "created": "2026-09-24",
+   "pushed": "2026-12-22",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [
+    "EnmpDgFD3OI",
+    "mGLhVaXlIyg"
+   ],
+   "models": [
+    "Claude Opus 5.5"
+   ],
+   "maker": "ai",
+   "form": "code",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/coolbat/awesome-opus-5.5-usecase",
+   "families": [
+    "Claude"
+   ]
+  },
+  {
    "repo": "GreenChennai/artboard",
    "name": "artboard",
    "owner": "GreenChennai",
@@ -687,37 +718,6 @@
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/user-lqt/world-execute-me",
    "families": []
-  },
-  {
-   "repo": "coolbat/awesome-opus-5.5-usecase",
-   "name": "awesome-opus-5.5-usecase",
-   "owner": "coolbat",
-   "avatar": "https://avatars.githubusercontent.com/u/26573413?v=4",
-   "url": "https://github.com/coolbat/awesome-opus-5.5-usecase",
-   "description": "Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN.",
-   "stars": 9,
-   "forks": 3,
-   "language": null,
-   "license": "CC0-1.0",
-   "created": "2026-09-24",
-   "pushed": "2026-12-21",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [
-    "EnmpDgFD3OI",
-    "mGLhVaXlIyg"
-   ],
-   "models": [
-    "Claude Opus 5.5"
-   ],
-   "maker": "ai",
-   "form": "code",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/coolbat/awesome-opus-5.5-usecase",
-   "families": [
-    "Claude"
-   ]
   },
   {
    "repo": "dingmark1/world_execute_me_win",
@@ -1100,7 +1100,7 @@
    "bilibili": [
     "BV1xCai6aE9g",
     "BV186pc65E68",
-    "BV1DNxU6WEqv"
+    "BV1RKNAePEKD"
    ],
    "youtube": [
     "q89Eze8hYSE",
@@ -1559,6 +1559,32 @@
    "form": "web",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/xunfe/mv-renderer",
+   "families": []
+  },
+  {
+   "repo": "PhamCarrot/world.execute-me",
+   "name": "world.execute-me",
+   "owner": "PhamCarrot",
+   "avatar": "https://avatars.githubusercontent.com/u/130298297?v=4",
+   "url": "https://github.com/PhamCarrot/world.execute-me",
+   "description": "i love this song",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "license": null,
+   "created": "2026-12-06",
+   "pushed": "2026-12-06",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [
+    "_1UUcgSP-Io"
+   ],
+   "models": [],
+   "maker": "unknown",
+   "form": "terminal",
+   "preview": "https://raw.githubusercontent.com/PhamCarrot/world.execute-me/main/screenshot.png",
+   "og": "https://opengraph.githubassets.com/1/PhamCarrot/world.execute-me",
    "families": []
   },
   {
@@ -2702,32 +2728,6 @@
    ]
   },
   {
-   "repo": "PhamCarrot/world.execute-me",
-   "name": "world.execute-me",
-   "owner": "PhamCarrot",
-   "avatar": "https://avatars.githubusercontent.com/u/130298297?v=4",
-   "url": "https://github.com/PhamCarrot/world.execute-me",
-   "description": "i love this song",
-   "stars": 1,
-   "forks": 0,
-   "language": "Python",
-   "license": null,
-   "created": "2026-12-06",
-   "pushed": "2026-12-06",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [
-    "_1UUcgSP-Io"
-   ],
-   "models": [],
-   "maker": "unknown",
-   "form": "terminal",
-   "preview": "https://raw.githubusercontent.com/PhamCarrot/world.execute-me/main/screenshot.png",
-   "og": "https://opengraph.githubassets.com/1/PhamCarrot/world.execute-me",
-   "families": []
-  },
-  {
    "repo": "chang-yu1/deepidle",
    "name": "deepidle",
    "owner": "chang-yu1",
@@ -2880,7 +2880,8 @@
    "demo": null,
    "homepage": null,
    "bilibili": [
-    "BV1GgUkzjE6n"
+    "BV1GgUkzjE6n",
+    "BV1qKUyzoE9c"
    ],
    "youtube": [],
    "models": [
@@ -5892,34 +5893,6 @@
    "families": []
   },
   {
-   "repo": "ShingStars/agent-mv-studio",
-   "name": "agent-mv-studio",
-   "owner": "ShingStars",
-   "avatar": "https://avatars.githubusercontent.com/u/287969491?v=4",
-   "url": "https://github.com/ShingStars/agent-mv-studio",
-   "description": "Deterministic, frame-by-frame music-video studio for AI agents: two fixed styles (three-ink plate / terminal pane), a storyboard compiler, a pure f(t) renderer and a QA harness.",
-   "stars": 0,
-   "forks": 0,
-   "language": "TypeScript",
-   "license": "MIT",
-   "created": "2026-10-18",
-   "pushed": "2026-10-18",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [
-    "GPT"
-   ],
-   "maker": "ai",
-   "form": "terminal",
-   "preview": "https://raw.githubusercontent.com/ShingStars/agent-mv-studio/main/docs/media/plate-sheet.png",
-   "og": "https://opengraph.githubassets.com/1/ShingStars/agent-mv-studio",
-   "families": [
-    "GPT / Codex"
-   ]
-  },
-  {
    "repo": "Vladimir15963/vivy_subsystem_lajit",
    "name": "vivy_subsystem_lajit",
    "owner": "Vladimir15963",
@@ -6498,22 +6471,20 @@
    "owner": "nishidsb",
    "avatar": "https://avatars.githubusercontent.com/u/105271324?v=4",
    "url": "https://github.com/nishidsb/partner-execute-me",
-   "description": "",
+   "description": "Partner.execute(me); — Windows AI 桌面伙伴与长期记忆助手（公开脱敏源码与干净公共构建）",
    "stars": 0,
    "forks": 0,
    "language": "JavaScript",
    "license": "MIT",
    "created": "2026-11-01",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "demo": null,
-   "homepage": null,
+   "homepage": "https://github.com/nishidsb/partner-execute-me/releases",
    "bilibili": [],
-   "youtube": [
-    "ESx_hhx1N4A"
-   ],
+   "youtube": [],
    "models": [],
-   "maker": "unknown",
-   "form": "web",
+   "maker": "ai",
+   "form": "terminal",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/nishidsb/partner-execute-me",
    "families": []
@@ -7429,7 +7400,7 @@
    "language": null,
    "license": null,
    "created": "2026-12-15",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-22",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7696,6 +7667,30 @@
    "form": "web",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/FrostLark-XH/unfinished-index-mv",
+   "families": []
+  },
+  {
+   "repo": "DeepShawn/world",
+   "name": "world",
+   "owner": "DeepShawn",
+   "avatar": "https://avatars.githubusercontent.com/u/170805285?v=4",
+   "url": "https://github.com/DeepShawn/world",
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "license": "AGPL-3.0",
+   "created": "2026-12-22",
+   "pushed": "2026-12-22",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "web",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/DeepShawn/world",
    "families": []
   }
  ]
