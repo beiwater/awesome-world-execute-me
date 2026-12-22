@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T00:33:17Z",
- "count": 299,
+ "generated": "2026-12-22T13:59:02Z",
+ "count": 300,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -9,8 +9,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1980,
-   "forks": 153,
+   "stars": 1982,
+   "forks": 154,
    "language": "HTML",
    "license": "MIT",
    "created": "2026-04-11",
@@ -33,8 +33,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 751,
-   "forks": 56,
+   "stars": 755,
+   "forks": 58,
    "language": "JavaScript",
    "license": "MIT",
    "created": "2026-10-06",
@@ -63,8 +63,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 749,
-   "forks": 66,
+   "stars": 750,
+   "forks": 67,
    "language": "Python",
    "license": "MIT",
    "created": "2026-09-29",
@@ -111,36 +111,6 @@
    "preview": "https://raw.githubusercontent.com/yym8224961/world.execute-me-ascii/main/docs/images/mv-cover.png",
    "og": "https://opengraph.githubassets.com/1/yym8224961/world.execute-me-ascii",
    "families": []
-  },
-  {
-   "repo": "syydaniel/awesome-code-animation",
-   "name": "awesome-code-animation",
-   "owner": "syydaniel",
-   "avatar": "https://avatars.githubusercontent.com/u/157094672?v=4",
-   "url": "https://github.com/syydaniel/awesome-code-animation",
-   "description": "按画风索引的「代码做动画 / 代码做 MV」开源项目合集 · Awesome open-source tools for making animations & music videos with code, indexed by visual style",
-   "stars": 318,
-   "forks": 30,
-   "language": "HTML",
-   "license": "CC0-1.0",
-   "created": "2026-11-03",
-   "pushed": "2026-12-21",
-   "demo": "https://syydaniel.github.io/awesome-code-animation/",
-   "homepage": null,
-   "bilibili": [
-    "BV1DNxU6WEqv"
-   ],
-   "youtube": [],
-   "models": [
-    "Claude Opus 5.5"
-   ],
-   "maker": "ai",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/syydaniel/awesome-code-animation/main/docs/showcase/huafeng-buhe-cover.jpg",
-   "og": "https://opengraph.githubassets.com/1/syydaniel/awesome-code-animation",
-   "families": [
-    "Claude"
-   ]
   },
   {
    "repo": "UM7lab/world.execute.me.html",
@@ -416,7 +386,7 @@
    "language": "JavaScript",
    "license": "NOASSERTION",
    "created": "2026-09-27",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "demo": "https://selinlee.github.io/ai-moe-atlas/",
    "homepage": "https://selinlee.github.io/ai-moe-atlas/",
    "bilibili": [
@@ -680,7 +650,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-09-06",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-22",
    "demo": null,
    "homepage": null,
    "bilibili": [
@@ -689,7 +659,7 @@
    "youtube": [],
    "models": [],
    "maker": "ai",
-   "form": "video",
+   "form": "terminal",
    "preview": "https://raw.githubusercontent.com/GreenChennai/artboard/main/assets/readme/hero-banner.png",
    "og": "https://opengraph.githubassets.com/1/GreenChennai/artboard",
    "families": []
@@ -1124,7 +1094,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -1234,6 +1204,34 @@
    ]
   },
   {
+   "repo": "ruziniuuuuu/awesome-hajimi",
+   "name": "awesome-hajimi",
+   "owner": "ruziniuuuuu",
+   "avatar": "https://avatars.githubusercontent.com/u/54934297?v=4",
+   "url": "https://github.com/ruziniuuuuu/awesome-hajimi",
+   "description": "A collection of hajimi (哈基米 in Chinese) on the Internet.",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "license": null,
+   "created": "2025-07-04",
+   "pushed": "2026-12-22",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1uoU6zTE8L",
+    "BV1DRU6zqExa",
+    "BV1abUrz5EfE"
+   ],
+   "youtube": [],
+   "models": [],
+   "maker": "ai",
+   "form": "code",
+   "preview": "https://raw.githubusercontent.com/ruziniuuuuu/awesome-hajimi/main/assets/covers/BV1uoU6zTE8L.jpg",
+   "og": "https://opengraph.githubassets.com/1/ruziniuuuuu/awesome-hajimi",
+   "families": []
+  },
+  {
    "repo": "chaxiteamat/word-execute-me",
    "name": "word-execute-me",
    "owner": "chaxiteamat",
@@ -1293,7 +1291,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1586,6 +1584,41 @@
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/bigsuperplum/dancing-line-world-execute-me",
    "families": []
+  },
+  {
+   "repo": "skitse/awesome-ai-videos",
+   "name": "awesome-ai-videos",
+   "owner": "skitse",
+   "avatar": "https://avatars.githubusercontent.com/u/66901934?v=4",
+   "url": "https://github.com/skitse/awesome-ai-videos",
+   "description": "用 AI 和代码做视频的开源仓库，带评分 · A scored list of repos for making videos with AI coding agents",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "license": "CC0-1.0",
+   "created": "2026-12-14",
+   "pushed": "2026-12-14",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1Sj4468EZz",
+    "BV1p14G65EKt",
+    "BV1qKnv6mE2E"
+   ],
+   "youtube": [
+    "3HjPatdeal4",
+    "HwTq25rbjhs"
+   ],
+   "models": [
+    "Claude Opus 5.5"
+   ],
+   "maker": "ai",
+   "form": "video",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/skitse/awesome-ai-videos",
+   "families": [
+    "Claude"
+   ]
   },
   {
    "repo": "Algeran-iw/WorldExecute",
@@ -1923,7 +1956,7 @@
    "language": "Python",
    "license": null,
    "created": "2026-09-28",
-   "pushed": "2026-10-27",
+   "pushed": "2026-12-22",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -2808,41 +2841,6 @@
    ]
   },
   {
-   "repo": "skitse/awesome-ai-videos",
-   "name": "awesome-ai-videos",
-   "owner": "skitse",
-   "avatar": "https://avatars.githubusercontent.com/u/66901934?v=4",
-   "url": "https://github.com/skitse/awesome-ai-videos",
-   "description": "用 AI 和代码做视频的开源仓库，带评分 · A scored list of repos for making videos with AI coding agents",
-   "stars": 1,
-   "forks": 0,
-   "language": "Python",
-   "license": "CC0-1.0",
-   "created": "2026-12-14",
-   "pushed": "2026-12-14",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [
-    "BV1Sj4468EZz",
-    "BV1p14G65EKt",
-    "BV1qKnv6mE2E"
-   ],
-   "youtube": [
-    "3HjPatdeal4",
-    "HwTq25rbjhs"
-   ],
-   "models": [
-    "Claude Opus 5.5"
-   ],
-   "maker": "ai",
-   "form": "video",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/skitse/awesome-ai-videos",
-   "families": [
-    "Claude"
-   ]
-  },
-  {
    "repo": "116GWT116/world-execute-me-mv",
    "name": "world-execute-me-mv",
    "owner": "116GWT116",
@@ -2865,6 +2863,36 @@
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/116GWT116/world-execute-me-mv",
    "families": []
+  },
+  {
+   "repo": "LeonEthan/awesome-kimi-k3-2-flash-videos",
+   "name": "awesome-kimi-k3-2-flash-videos",
+   "owner": "LeonEthan",
+   "avatar": "https://avatars.githubusercontent.com/u/186009580?v=4",
+   "url": "https://github.com/LeonEthan/awesome-kimi-k3-2-flash-videos",
+   "description": "A growing collection of excellent 3D videos made with Kimi K3.2 Flash and the prompts behind them.",
+   "stars": 1,
+   "forks": 0,
+   "language": null,
+   "license": "MIT",
+   "created": "2026-12-22",
+   "pushed": "2026-12-22",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1GgUkzjE6n"
+   ],
+   "youtube": [],
+   "models": [
+    "Kimi K3.2"
+   ],
+   "maker": "ai",
+   "form": "video",
+   "preview": "https://raw.githubusercontent.com/LeonEthan/awesome-kimi-k3-2-flash-videos/main/assets/videos/19-xueyu1125-559915.jpg",
+   "og": "https://opengraph.githubassets.com/1/LeonEthan/awesome-kimi-k3-2-flash-videos",
+   "families": [
+    "Kimi"
+   ]
   },
   {
    "repo": "2ndERROR/world.execute-me-",
@@ -2902,7 +2930,7 @@
    "language": null,
    "license": null,
    "created": "2020-09-24",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -4143,10 +4171,10 @@
    "description": "Python and TypeScript tools for inspectable AI and mathematical research. Engineering and AI research portfolio by Chih-Kai Wang.",
    "stars": 0,
    "forks": 0,
-   "language": "Python",
+   "language": null,
    "license": null,
    "created": "2026-08-02",
-   "pushed": "2026-11-08",
+   "pushed": "2026-12-22",
    "demo": "https://f0909172434.github.io/",
    "homepage": "https://f0909172434.github.io/",
    "bilibili": [],
@@ -6005,7 +6033,7 @@
    "language": null,
    "license": null,
    "created": "2026-10-22",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -6282,9 +6310,9 @@
    "stars": 0,
    "forks": 0,
    "language": "HTML",
-   "license": null,
+   "license": "NOASSERTION",
    "created": "2026-10-28",
-   "pushed": "2026-10-28",
+   "pushed": "2026-12-22",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7343,7 +7371,7 @@
    "language": "JavaScript",
    "license": null,
    "created": "2026-12-15",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-22",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7503,10 +7531,12 @@
    "language": "JavaScript",
    "license": null,
    "created": "2026-12-17",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "demo": null,
    "homepage": null,
-   "bilibili": [],
+   "bilibili": [
+    "BV1GQUkzEExB"
+   ],
    "youtube": [],
    "models": [],
    "maker": "unknown",
