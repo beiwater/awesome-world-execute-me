@@ -60,8 +60,8 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 <!-- works:start -->
 ### 网页 Web
 
-- [Unclecheng-li/AI\_Animation](https://github.com/Unclecheng-li/AI_Animation) - 本项目整理了用于生成\[炫酷 HTML 动画网页\]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别. ★ 1983；AI 模型：未注明.
-- [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) - World.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞. ★ 759；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV186pc65E68).
+- [Unclecheng-li/AI\_Animation](https://github.com/Unclecheng-li/AI_Animation) - 本项目整理了用于生成\[炫酷 HTML 动画网页\]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别. ★ 1986；AI 模型：未注明.
+- [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) - World.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞. ★ 763；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV186pc65E68).
 - [UM7lab/world.execute.me.html](https://github.com/UM7lab/world.execute.me.html) - Song world.execute (me) ; Presented in HTML. ★ 264.
 - [HuJK/world-execute-me-mv](https://github.com/HuJK/world-execute-me-mv) - 网页形式的二创作品. ★ 71；AI 模型：Claude, GPT；[YouTube](https://www.youtube.com/watch?v=q89Eze8hYSE).
 - [FrostNovaOrg/world-execute-web](https://github.com/FrostNovaOrg/world-execute-web) - The web player for a fully code-generated music video of Mili's "world.execute (me) ;": every frame rendered live in your browser. ★ 64.
@@ -98,6 +98,7 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [ASGM258/world-excute-me-Gemini](https://github.com/ASGM258/world-excute-me-Gemini) - 网页形式的二创作品. ★ 1；AI 模型：Gemini；[B站](https://www.bilibili.com/video/BV186pc65E68).
 - [chang-yu1/deepidle](https://github.com/chang-yu1/deepidle) - 摸鱼. ★ 1.
 - [116GWT116/world-execute-me-mv](https://github.com/116GWT116/world-execute-me-mv) - 《World.execute(me);》个人二创歌词 MV · 高炜彤 · 成片与制作工程. ★ 1.
+- [aoang-git/aoang-world.execute-me-](https://github.com/aoang-git/aoang-world.execute-me-) - 网页形式的二创作品. ★ 1；[B站](https://www.bilibili.com/video/BV1GQUkzEExB).
 - [monSteRhhe/world.execute.me-PV-codeScrolling-Demo](https://github.com/monSteRhhe/world.execute.me-PV-codeScrolling-Demo) - Js/jq写的world.execute(me); PV的代码滚动. ★ 0；制作：手写；[在线 demo](https://monsterhhe.github.io/world.execute.me-PV-codeScrolling-Demo/).
 - [world-executed/world-executed.github.io](https://github.com/world-executed/world-executed.github.io) - 网页形式的二创作品. ★ 0；[在线 demo](https://world-executed.github.io/).
 - [meowlok327/w.eme](https://github.com/meowlok327/w.eme) - 网页形式的二创作品. ★ 0；[在线 demo](https://meowlok327.github.io/w.eme/)；[YouTube](https://www.youtube.com/watch?v=ESx_hy1n7HA).
@@ -172,7 +173,6 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [syc8812/world-execute-me-deepseek-mv](https://github.com/syc8812/world-execute-me-deepseek-mv) - DeepSeek whale-girl · unofficial non-commercial fan-made animated MV for Mili — world.execute(me);. ★ 0；AI 模型：DeepSeek；[B站](https://www.bilibili.com/video/BV1ds411e7df).
 - [ylu574983-maker/world-execute-me-gemini-4k60](https://github.com/ylu574983-maker/world-execute-me-gemini-4k60) - Native 4K 60fps code-rendered MV of Mili world.execute(me); by 蓝忘羽 &amp; Gemini 4 Neon (Antigravity). ★ 0；AI 模型：Gemini 4.
 - [Transitttt/OneStroke](https://github.com/Transitttt/OneStroke) - 网页形式的二创作品. ★ 0.
-- [aoang-git/aoang-world.execute-me-](https://github.com/aoang-git/aoang-world.execute-me-) - 网页形式的二创作品. ★ 0；[B站](https://www.bilibili.com/video/BV1GQUkzEExB).
 - [brian19109/world.ask-me-](https://github.com/brian19109/world.ask-me-) - 网页形式的二创作品. ★ 0；[B站](https://www.bilibili.com/video/BV1xCai6aE9g).
 - [Xyq0312/world-execute-me](https://github.com/Xyq0312/world-execute-me) - World.execute(me); — fan-made procedural 3D film (0–213.4 s, 6402 frames): full source, live browser studio, local cinema, deterministic MP4 renderer, GitHub Release / Pages. ★ 0；[在线 demo](https://xyq0312.github.io/world-execute-me/).
 - [capman78/DeepSeek1214-world.execute-me-](https://github.com/capman78/DeepSeek1214-world.execute-me-) - 2026/12/18. ★ 0；AI 模型：DeepSeek V1214.
@@ -264,11 +264,11 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 
 ### 代码渲染视频 PV Video
 
+- [LeonEthan/awesome-kimi-k3-2-flash-videos](https://github.com/LeonEthan/awesome-kimi-k3-2-flash-videos) - A growing collection of excellent 3D videos made with Kimi K3.2 Flash and the prompts behind them. ★ 3；AI 模型：Kimi K3.2；[B站](https://www.bilibili.com/video/BV1GgUkzjE6n).
 - [yuki-kongbai/AI-creation](https://github.com/yuki-kongbai/AI-creation) - 这是我创建的第一个项目。/This is my first project. ★ 2；AI 模型：未注明；[B站](https://www.bilibili.com/video/BV12XWF6gEqB).
 - [skitse/awesome-ai-videos](https://github.com/skitse/awesome-ai-videos) - 用 AI 和代码做视频的开源仓库，带评分 · A scored list of repos for making videos with AI coding agents. ★ 2；AI 模型：Claude Opus 5.5；[B站](https://www.bilibili.com/video/BV1Sj4468EZz)；[YouTube](https://www.youtube.com/watch?v=3HjPatdeal4).
 - [eryuemu/ai-passport-world-execute-me](https://github.com/eryuemu/ai-passport-world-execute-me) - World.execute(me); Cyber Whale Player for FoloToy AI Passport (ESP32-C3) \| 赛博大肥鱼离线播放器固件. ★ 1；AI 模型：未注明；[B站](https://www.bilibili.com/video/BV1qMHr6eEyy).
 - [scenesuki/world-execute-me-unofficial-mv](https://github.com/scenesuki/world-execute-me-unofficial-mv) - An unofficial music video for Mili's world.execute(me);, rendered frame by frame with Python and Skia. ★ 1；[B站](https://www.bilibili.com/video/BV1PaC1zcEnh)；[YouTube](https://www.youtube.com/watch?v=ESx_hy1n7HA).
-- [LeonEthan/awesome-kimi-k3-2-flash-videos](https://github.com/LeonEthan/awesome-kimi-k3-2-flash-videos) - A growing collection of excellent 3D videos made with Kimi K3.2 Flash and the prompts behind them. ★ 1；AI 模型：Kimi K3.2；[B站](https://www.bilibili.com/video/BV1GgUkzjE6n).
 - [Neonflare8052/MV](https://github.com/Neonflare8052/MV) - 代码渲染视频形式的二创作品. ★ 0；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV1SgaY64EG5).
 - [liuliuliu-a11y/world-execute-me-fan-mv](https://github.com/liuliuliu-a11y/world-execute-me-fan-mv) - Mili《world.execute(me);》四版非官方同人 MV 源码 · Canvas / OpenGL / GLSL · 含 AI 生成原画 \| No music or full lyrics included. ★ 0；AI 模型：未注明；[B站](https://www.bilibili.com/video/BV15xC9zTEAv).
 - [378406712/world-execute-me-last-line](https://github.com/378406712/world-execute-me-last-line) - 「最后一行」— Mili《world.execute(me);》非官方同人 MV 企划：渲染源码 · 插画字体 · 交互分镜手册 \| Unofficial fan MV: render sources, art &amp; interactive storyboard. ★ 0；[B站](https://www.bilibili.com/video/BV186pc65E68).
@@ -285,7 +285,6 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [OyogurtO/GodDrinksJava](https://github.com/OyogurtO/GodDrinksJava) - Java implementation of Mili - world.execute(me);. ★ 12；[B站](https://www.bilibili.com/video/BV1aa4y1y7dU).
 - [coolbat/awesome-opus-5.5-usecase](https://github.com/coolbat/awesome-opus-5.5-usecase) - Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN. ★ 10；AI 模型：Claude Opus 5.5；[YouTube](https://www.youtube.com/watch?v=EnmpDgFD3OI).
 - [ProbiusOfficial/world.execute.me](https://github.com/ProbiusOfficial/world.execute.me) - 代码实现形式的二创作品. ★ 7.
-- [ruziniuuuuu/awesome-hajimi](https://github.com/ruziniuuuuu/awesome-hajimi) - A collection of hajimi (哈基米 in Chinese) on the Internet. ★ 2；AI 模型：未注明；[B站](https://www.bilibili.com/video/BV1uoU6zTE8L).
 - [Harris1121/awesome-deepseek-harness](https://github.com/Harris1121/awesome-deepseek-harness) - Find the right DeepSeek Harness tools faster — see what’s popular, rising and worth using. ★ 2；AI 模型：未注明.
 - [Algeran-iw/WorldExecute](https://github.com/Algeran-iw/WorldExecute) - IWBTG fangame avoidance. ★ 1；制作：手写.
 - [andrerfcsantos/goddrinksjava](https://github.com/andrerfcsantos/goddrinksjava) - Code for the song "Mili - world.execute(me);". ★ 1；制作：手写；[YouTube](https://www.youtube.com/watch?v=ESx_hy1n7HA).
