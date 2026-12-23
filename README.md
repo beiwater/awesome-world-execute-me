@@ -60,8 +60,8 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 <!-- works:start -->
 ### 网页 Web
 
-- [Unclecheng-li/AI\_Animation](https://github.com/Unclecheng-li/AI_Animation) - 本项目整理了用于生成\[炫酷 HTML 动画网页\]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别. ★ 1982；AI 模型：未注明.
-- [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) - World.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞. ★ 756；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV186pc65E68).
+- [Unclecheng-li/AI\_Animation](https://github.com/Unclecheng-li/AI_Animation) - 本项目整理了用于生成\[炫酷 HTML 动画网页\]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别. ★ 1983；AI 模型：未注明.
+- [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) - World.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞. ★ 759；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV186pc65E68).
 - [UM7lab/world.execute.me.html](https://github.com/UM7lab/world.execute.me.html) - Song world.execute (me) ; Presented in HTML. ★ 264.
 - [HuJK/world-execute-me-mv](https://github.com/HuJK/world-execute-me-mv) - 网页形式的二创作品. ★ 71；AI 模型：Claude, GPT；[YouTube](https://www.youtube.com/watch?v=q89Eze8hYSE).
 - [FrostNovaOrg/world-execute-web](https://github.com/FrostNovaOrg/world-execute-web) - The web player for a fully code-generated music video of Mili's "world.execute (me) ;": every frame rendered live in your browser. ★ 64.
@@ -272,6 +272,7 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [Neonflare8052/MV](https://github.com/Neonflare8052/MV) - 代码渲染视频形式的二创作品. ★ 0；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV1SgaY64EG5).
 - [liuliuliu-a11y/world-execute-me-fan-mv](https://github.com/liuliuliu-a11y/world-execute-me-fan-mv) - Mili《world.execute(me);》四版非官方同人 MV 源码 · Canvas / OpenGL / GLSL · 含 AI 生成原画 \| No music or full lyrics included. ★ 0；AI 模型：未注明；[B站](https://www.bilibili.com/video/BV15xC9zTEAv).
 - [378406712/world-execute-me-last-line](https://github.com/378406712/world-execute-me-last-line) - 「最后一行」— Mili《world.execute(me);》非官方同人 MV 企划：渲染源码 · 插画字体 · 交互分镜手册 \| Unofficial fan MV: render sources, art &amp; interactive storyboard. ★ 0；[B站](https://www.bilibili.com/video/BV186pc65E68).
+- [bddjr/Neurotoxin](https://github.com/bddjr/Neurotoxin) - 我是怎么用 Codex（GPT 6.3 Astra）制作 Neurotoxin Scratch MV 的：聊天记录、Python 生成脚本与视频录制过程. ★ 0；AI 模型：Codex, GPT-6.3 Astra；[B站](https://www.bilibili.com/video/BV1Znss6wErh).
 
 ### 代码实现 Code
 
