@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:45:45Z",
+ "generated": "2026-12-23T22:56:08Z",
  "count": 300,
  "works": [
   {
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1986,
+   "stars": 1988,
    "forks": 156,
    "language": "HTML",
    "license": "MIT",
@@ -196,7 +196,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/124945749?v=4",
    "url": "https://github.com/Kritzkingvoid/Execute.SingAlone-Me-",
    "description": "Console animation from a song by @Mili. World.Execute(me); It's a nice song, you should listen to it",
-   "stars": 126,
+   "stars": 127,
    "forks": 11,
    "language": "C#",
    "license": null,
@@ -278,7 +278,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/173586187?v=4",
    "url": "https://github.com/pdog9963/littlecat",
    "description": "DeepSeek全能越狱",
-   "stars": 52,
+   "stars": 53,
    "forks": 11,
    "language": "JavaScript",
    "license": "GPL-3.0",
@@ -639,44 +639,13 @@
    ]
   },
   {
-   "repo": "coolbat/awesome-opus-5.5-usecase",
-   "name": "awesome-opus-5.5-usecase",
-   "owner": "coolbat",
-   "avatar": "https://avatars.githubusercontent.com/u/26573413?v=4",
-   "url": "https://github.com/coolbat/awesome-opus-5.5-usecase",
-   "description": "Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN.",
-   "stars": 10,
-   "forks": 3,
-   "language": null,
-   "license": "CC0-1.0",
-   "created": "2026-09-24",
-   "pushed": "2026-12-22",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [
-    "EnmpDgFD3OI",
-    "mGLhVaXlIyg"
-   ],
-   "models": [
-    "Claude Opus 5.5"
-   ],
-   "maker": "ai",
-   "form": "code",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/coolbat/awesome-opus-5.5-usecase",
-   "families": [
-    "Claude"
-   ]
-  },
-  {
    "repo": "GreenChennai/artboard",
    "name": "artboard",
    "owner": "GreenChennai",
    "avatar": "https://avatars.githubusercontent.com/u/33357929?v=4",
    "url": "https://github.com/GreenChennai/artboard",
    "description": "HTML 海报工作室 —— AI Agent Skill:用 HTML/CSS 绘制平面设计级海报/KV/小红书封面/信息长图/名片/三折页/易拉宝,Playwright 渲染导出 PNG/GIF/MP4/PDF",
-   "stars": 9,
+   "stars": 10,
    "forks": 0,
    "language": "Python",
    "license": "NOASSERTION",
@@ -694,6 +663,37 @@
    "preview": "https://raw.githubusercontent.com/GreenChennai/artboard/main/assets/readme/hero-banner.png",
    "og": "https://opengraph.githubassets.com/1/GreenChennai/artboard",
    "families": []
+  },
+  {
+   "repo": "coolbat/awesome-opus-5.5-usecase",
+   "name": "awesome-opus-5.5-usecase",
+   "owner": "coolbat",
+   "avatar": "https://avatars.githubusercontent.com/u/26573413?v=4",
+   "url": "https://github.com/coolbat/awesome-opus-5.5-usecase",
+   "description": "Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN.",
+   "stars": 10,
+   "forks": 3,
+   "language": null,
+   "license": "CC0-1.0",
+   "created": "2026-09-24",
+   "pushed": "2026-12-23",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [
+    "EnmpDgFD3OI",
+    "mGLhVaXlIyg"
+   ],
+   "models": [
+    "Claude Opus 5.5"
+   ],
+   "maker": "ai",
+   "form": "code",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/coolbat/awesome-opus-5.5-usecase",
+   "families": [
+    "Claude"
+   ]
   },
   {
    "repo": "user-lqt/world-execute-me",
@@ -950,6 +950,38 @@
    "families": []
   },
   {
+   "repo": "LeonEthan/awesome-kimi-k3-2-flash-videos",
+   "name": "awesome-kimi-k3-2-flash-videos",
+   "owner": "LeonEthan",
+   "avatar": "https://avatars.githubusercontent.com/u/186009580?v=4",
+   "url": "https://github.com/LeonEthan/awesome-kimi-k3-2-flash-videos",
+   "description": "A growing collection of excellent 3D videos made with Kimi K3.2 Flash and the prompts behind them.",
+   "stars": 4,
+   "forks": 0,
+   "language": "Python",
+   "license": "MIT",
+   "created": "2026-12-22",
+   "pushed": "2026-12-23",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1GgUkzjE6n",
+    "BV1qKUyzoE9c",
+    "BV1t2U1zEEpb"
+   ],
+   "youtube": [],
+   "models": [
+    "Kimi K3.2"
+   ],
+   "maker": "ai",
+   "form": "video",
+   "preview": "https://raw.githubusercontent.com/LeonEthan/awesome-kimi-k3-2-flash-videos/main/assets/videos/19-xueyu1125-559915.jpg",
+   "og": "https://opengraph.githubassets.com/1/LeonEthan/awesome-kimi-k3-2-flash-videos",
+   "families": [
+    "Kimi"
+   ]
+  },
+  {
    "repo": "tomokaitoh/world.execute_me",
    "name": "world.execute_me",
    "owner": "tomokaitoh",
@@ -1201,38 +1233,6 @@
    "og": "https://opengraph.githubassets.com/1/kumu-ze/i-begin-at-three",
    "families": [
     "GPT / Codex"
-   ]
-  },
-  {
-   "repo": "LeonEthan/awesome-kimi-k3-2-flash-videos",
-   "name": "awesome-kimi-k3-2-flash-videos",
-   "owner": "LeonEthan",
-   "avatar": "https://avatars.githubusercontent.com/u/186009580?v=4",
-   "url": "https://github.com/LeonEthan/awesome-kimi-k3-2-flash-videos",
-   "description": "A growing collection of excellent 3D videos made with Kimi K3.2 Flash and the prompts behind them.",
-   "stars": 3,
-   "forks": 0,
-   "language": "Python",
-   "license": "MIT",
-   "created": "2026-12-22",
-   "pushed": "2026-12-23",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [
-    "BV1GgUkzjE6n",
-    "BV1qKUyzoE9c",
-    "BV1t2U1zEEpb"
-   ],
-   "youtube": [],
-   "models": [
-    "Kimi K3.2"
-   ],
-   "maker": "ai",
-   "form": "video",
-   "preview": "https://raw.githubusercontent.com/LeonEthan/awesome-kimi-k3-2-flash-videos/main/assets/videos/19-xueyu1125-559915.jpg",
-   "og": "https://opengraph.githubassets.com/1/LeonEthan/awesome-kimi-k3-2-flash-videos",
-   "families": [
-    "Kimi"
    ]
   },
   {
@@ -6005,7 +6005,7 @@
    "language": null,
    "license": null,
    "created": "2026-10-22",
-   "pushed": "2026-12-22",
+   "pushed": "2026-12-23",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -6927,7 +6927,7 @@
    "language": null,
    "license": null,
    "created": "2026-11-27",
-   "pushed": "2026-12-22",
+   "pushed": "2026-12-23",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7341,7 +7341,7 @@
    "language": "JavaScript",
    "license": null,
    "created": "2026-12-15",
-   "pushed": "2026-12-22",
+   "pushed": "2026-12-23",
    "demo": null,
    "homepage": null,
    "bilibili": [],
