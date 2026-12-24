@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T06:02:02Z",
+ "generated": "2026-12-24T13:49:40Z",
  "count": 301,
  "works": [
   {
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1991,
+   "stars": 1995,
    "forks": 156,
    "language": "HTML",
    "license": "MIT",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 763,
+   "stars": 765,
    "forks": 59,
    "language": "JavaScript",
    "license": "MIT",
@@ -1126,7 +1126,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -1236,6 +1236,34 @@
    ]
   },
   {
+   "repo": "ruziniuuuuu/awesome-hajimi",
+   "name": "awesome-hajimi",
+   "owner": "ruziniuuuuu",
+   "avatar": "https://avatars.githubusercontent.com/u/54934297?v=4",
+   "url": "https://github.com/ruziniuuuuu/awesome-hajimi",
+   "description": "A collection of hajimi (哈基米 in Chinese) on the Internet.",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "license": null,
+   "created": "2025-07-04",
+   "pushed": "2026-12-24",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1McS4zwEi7",
+    "BV1uqS4ziEdU",
+    "BV1TCS4zaE6C"
+   ],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "code",
+   "preview": "https://raw.githubusercontent.com/ruziniuuuuu/awesome-hajimi/main/assets/covers/BV1McS4zwEi7.jpg",
+   "og": "https://opengraph.githubassets.com/1/ruziniuuuuu/awesome-hajimi",
+   "families": []
+  },
+  {
    "repo": "chaxiteamat/word-execute-me",
    "name": "word-execute-me",
    "owner": "chaxiteamat",
@@ -1295,7 +1323,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -4727,30 +4755,6 @@
    ]
   },
   {
-   "repo": "soralcf/world-execute-me-tui",
-   "name": "world-execute-me-tui",
-   "owner": "soralcf",
-   "avatar": "https://avatars.githubusercontent.com/u/214878915?v=4",
-   "url": "https://github.com/soralcf/world-execute-me-tui",
-   "description": "Complete code-rendered TUI fan visual for Mili world.execute(me);. MIT code, credited CC BY-NC-SA artwork; bring your own music and lyrics.",
-   "stars": 0,
-   "forks": 0,
-   "language": "Python",
-   "license": "MIT",
-   "created": "2026-10-01",
-   "pushed": "2026-10-01",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "terminal",
-   "preview": "https://raw.githubusercontent.com/soralcf/world-execute-me-tui/main/docs/visual-preview.jpg",
-   "og": "https://opengraph.githubassets.com/1/soralcf/world-execute-me-tui",
-   "families": []
-  },
-  {
    "repo": "yizhiclc/models-acts",
    "name": "models-acts",
    "owner": "yizhiclc",
@@ -6029,7 +6033,7 @@
    "language": null,
    "license": null,
    "created": "2026-10-22",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7330,34 +7334,6 @@
    "families": []
   },
   {
-   "repo": "hlpk270914/lyric-mv",
-   "name": "lyric-mv",
-   "owner": "hlpk270914",
-   "avatar": "https://avatars.githubusercontent.com/u/186126433?v=4",
-   "url": "https://github.com/hlpk270914/lyric-mv",
-   "description": "Lyric MV · 适用于 Codex 的本地音乐动画工作流，含角色定妆、歌词编排、二维与三维合成、分段渲染、审片返工和三个教学工程。",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "license": null,
-   "created": "2026-12-15",
-   "pushed": "2026-12-23",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [
-    "Codex"
-   ],
-   "maker": "ai",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/hlpk270914/lyric-mv/main/lyric-mv/examples/moon/source/assets/iris-e7a8e662e9c80a93.png",
-   "og": "https://opengraph.githubassets.com/1/hlpk270914/lyric-mv",
-   "families": [
-    "GPT / Codex"
-   ]
-  },
-  {
    "repo": "syc8812/world-execute-me-deepseek-mv",
    "name": "world-execute-me-deepseek-mv",
    "owner": "syc8812",
@@ -7719,6 +7695,30 @@
    "form": "terminal",
    "preview": "https://raw.githubusercontent.com/BrunoLimaGiacomi/WorldExecute-Pygame/main/preview.gif",
    "og": "https://opengraph.githubassets.com/1/BrunoLimaGiacomi/WorldExecute-Pygame",
+   "families": []
+  },
+  {
+   "repo": "catopia-meow/world-execute-me-paper-theatre",
+   "name": "world-execute-me-paper-theatre",
+   "owner": "catopia-meow",
+   "avatar": "https://avatars.githubusercontent.com/u/344659153?v=4",
+   "url": "https://github.com/catopia-meow/world-execute-me-paper-theatre",
+   "description": "PHASE | Mili · world.execute(me); | Noncommercial AI-assisted paper theatre, Canvas animation, layered cut-outs and a 60 fps offline renderer.",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "created": "2026-12-24",
+   "pushed": "2026-12-24",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/catopia-meow/world-execute-me-paper-theatre/main/docs/stills/paper-theatre.jpg",
+   "og": "https://opengraph.githubassets.com/1/catopia-meow/world-execute-me-paper-theatre",
    "families": []
   }
  ]
