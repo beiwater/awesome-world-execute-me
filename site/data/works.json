@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T05:58:47Z",
+ "generated": "2026-12-25T13:44:08Z",
  "count": 301,
  "works": [
   {
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 1998,
+   "stars": 2000,
    "forks": 156,
    "language": "HTML",
    "license": "MIT",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 766,
+   "stars": 769,
    "forks": 59,
    "language": "JavaScript",
    "license": "MIT",
@@ -95,7 +95,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25396929?v=4",
    "url": "https://github.com/yym8224961/world.execute-me-ascii",
    "description": "world.execute(me); —ascii",
-   "stars": 414,
+   "stars": 415,
    "forks": 33,
    "language": "Python",
    "license": null,
@@ -278,7 +278,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/173586187?v=4",
    "url": "https://github.com/pdog9963/littlecat",
    "description": "DeepSeek全能越狱",
-   "stars": 54,
+   "stars": 55,
    "forks": 12,
    "language": "JavaScript",
    "license": "GPL-3.0",
@@ -381,7 +381,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/8092113?v=4",
    "url": "https://github.com/SelinLee/ai-moe-atlas",
    "description": "AI character atlas and asset toolkit · 中文 / English / 日本語 · Collect existing artwork, preserve provenance, normalize assets",
-   "stars": 27,
+   "stars": 28,
    "forks": 1,
    "language": "JavaScript",
    "license": "NOASSERTION",
@@ -1126,7 +1126,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -1236,34 +1236,6 @@
    ]
   },
   {
-   "repo": "ruziniuuuuu/awesome-hajimi",
-   "name": "awesome-hajimi",
-   "owner": "ruziniuuuuu",
-   "avatar": "https://avatars.githubusercontent.com/u/54934297?v=4",
-   "url": "https://github.com/ruziniuuuuu/awesome-hajimi",
-   "description": "A collection of hajimi (哈基米 in Chinese) on the Internet.",
-   "stars": 2,
-   "forks": 0,
-   "language": "Python",
-   "license": null,
-   "created": "2025-07-04",
-   "pushed": "2026-12-24",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [
-    "BV1McS4zwEi7",
-    "BV1uqS4ziEdU",
-    "BV1TCS4zaE6C"
-   ],
-   "youtube": [],
-   "models": [],
-   "maker": "unknown",
-   "form": "code",
-   "preview": "https://raw.githubusercontent.com/ruziniuuuuu/awesome-hajimi/main/assets/covers/BV1McS4zwEi7.jpg",
-   "og": "https://opengraph.githubassets.com/1/ruziniuuuuu/awesome-hajimi",
-   "families": []
-  },
-  {
    "repo": "chaxiteamat/word-execute-me",
    "name": "word-execute-me",
    "owner": "chaxiteamat",
@@ -1323,7 +1295,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -4226,7 +4198,7 @@
    "language": null,
    "license": null,
    "created": "2026-08-02",
-   "pushed": "2026-12-22",
+   "pushed": "2026-12-25",
    "demo": "https://f0909172434.github.io/",
    "homepage": "https://f0909172434.github.io/",
    "bilibili": [],
@@ -7720,6 +7692,34 @@
    "preview": "https://raw.githubusercontent.com/catopia-meow/world-execute-me-paper-theatre/main/docs/stills/paper-theatre.jpg",
    "og": "https://opengraph.githubassets.com/1/catopia-meow/world-execute-me-paper-theatre",
    "families": []
+  },
+  {
+   "repo": "Buer2007/world-execute-me-mv",
+   "name": "world-execute-me-mv",
+   "owner": "Buer2007",
+   "avatar": "https://avatars.githubusercontent.com/u/266991624?v=4",
+   "url": "https://github.com/Buer2007/world-execute-me-mv",
+   "description": "A procedural 3D WebGL, GLSL shader, kinetic typography & Web Audio MV tribute to Mili's world.execute(me);",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "license": null,
+   "created": "2026-12-25",
+   "pushed": "2026-12-25",
+   "demo": "https://buer2007.github.io/world-execute-me-mv/",
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "Gemini"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/Buer2007/world-execute-me-mv/main/cover-16x9.png",
+   "og": "https://opengraph.githubassets.com/1/Buer2007/world-execute-me-mv",
+   "families": [
+    "Gemini"
+   ]
   }
  ]
 }
