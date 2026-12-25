@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:44:08Z",
+ "generated": "2026-12-25T22:52:31Z",
  "count": 301,
  "works": [
   {
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 769,
+   "stars": 770,
    "forks": 59,
    "language": "JavaScript",
    "license": "MIT",
@@ -63,7 +63,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 753,
+   "stars": 755,
    "forks": 66,
    "language": "Python",
    "license": "MIT",
@@ -676,7 +676,7 @@
    "language": null,
    "license": "CC0-1.0",
    "created": "2026-09-24",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -5516,7 +5516,7 @@
    "description": "",
    "stars": 0,
    "forks": 0,
-   "language": "C",
+   "language": "C3",
    "license": "NOASSERTION",
    "created": "2026-10-11",
    "pushed": "2026-12-25",
