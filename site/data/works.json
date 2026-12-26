@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:59:15Z",
+ "generated": "2026-12-26T21:48:44Z",
  "count": 302,
  "works": [
   {
@@ -9,8 +9,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 2002,
-   "forks": 157,
+   "stars": 2004,
+   "forks": 158,
    "language": "HTML",
    "license": "MIT",
    "created": "2026-04-11",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 776,
+   "stars": 777,
    "forks": 59,
    "language": "JavaScript",
    "license": "MIT",
@@ -63,8 +63,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 756,
-   "forks": 67,
+   "stars": 759,
+   "forks": 68,
    "language": "Python",
    "license": "MIT",
    "created": "2026-09-29",
@@ -676,7 +676,7 @@
    "language": null,
    "license": "CC0-1.0",
    "created": "2026-09-24",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -2893,6 +2893,34 @@
    "families": [
     "GPT / Codex",
     "Claude",
+    "Gemini"
+   ]
+  },
+  {
+   "repo": "ylu574983-maker/world-execute-me-gemini-4k60",
+   "name": "world-execute-me-gemini-4k60",
+   "owner": "ylu574983-maker",
+   "avatar": "https://avatars.githubusercontent.com/u/365573407?v=4",
+   "url": "https://github.com/ylu574983-maker/world-execute-me-gemini-4k60",
+   "description": "Native 4K 60fps code-rendered MV of Mili world.execute(me); by 蓝忘羽 & Gemini 4 Neon (Antigravity)",
+   "stars": 1,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "created": "2026-12-15",
+   "pushed": "2026-12-15",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "Gemini 4"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/ylu574983-maker/world-execute-me-gemini-4k60/main/docs/cover.jpg",
+   "og": "https://opengraph.githubassets.com/1/ylu574983-maker/world-execute-me-gemini-4k60",
+   "families": [
     "Gemini"
    ]
   },
@@ -5580,7 +5608,7 @@
    "language": "C3",
    "license": "NOASSERTION",
    "created": "2026-10-11",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -6478,7 +6506,7 @@
    "language": "HTML",
    "license": "NOASSERTION",
    "created": "2026-11-01",
-   "pushed": "2026-11-01",
+   "pushed": "2026-12-26",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -6988,7 +7016,7 @@
    "language": null,
    "license": null,
    "created": "2026-11-27",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7443,34 +7471,6 @@
    "preview": "https://files.catbox.moe/80pz19.png",
    "og": "https://opengraph.githubassets.com/1/worldexecute-delilah/worldexecute-delilah",
    "families": []
-  },
-  {
-   "repo": "ylu574983-maker/world-execute-me-gemini-4k60",
-   "name": "world-execute-me-gemini-4k60",
-   "owner": "ylu574983-maker",
-   "avatar": "https://avatars.githubusercontent.com/u/365573407?v=4",
-   "url": "https://github.com/ylu574983-maker/world-execute-me-gemini-4k60",
-   "description": "Native 4K 60fps code-rendered MV of Mili world.execute(me); by 蓝忘羽 & Gemini 4 Neon (Antigravity)",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "license": "NOASSERTION",
-   "created": "2026-12-15",
-   "pushed": "2026-12-15",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [
-    "Gemini 4"
-   ],
-   "maker": "ai",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/ylu574983-maker/world-execute-me-gemini-4k60/main/docs/cover.jpg",
-   "og": "https://opengraph.githubassets.com/1/ylu574983-maker/world-execute-me-gemini-4k60",
-   "families": [
-    "Gemini"
-   ]
   },
   {
    "repo": "378406712/world-execute-me-last-line",
