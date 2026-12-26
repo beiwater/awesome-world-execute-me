@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T05:50:46Z",
- "count": 301,
+ "generated": "2026-12-26T12:59:15Z",
+ "count": 302,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -9,8 +9,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 2001,
-   "forks": 156,
+   "stars": 2002,
+   "forks": 157,
    "language": "HTML",
    "license": "MIT",
    "created": "2026-04-11",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 773,
+   "stars": 776,
    "forks": 59,
    "language": "JavaScript",
    "license": "MIT",
@@ -351,6 +351,34 @@
    "families": []
   },
   {
+   "repo": "SelinLee/ai-moe-atlas",
+   "name": "ai-moe-atlas",
+   "owner": "SelinLee",
+   "avatar": "https://avatars.githubusercontent.com/u/8092113?v=4",
+   "url": "https://github.com/SelinLee/ai-moe-atlas",
+   "description": "AI character atlas and asset toolkit · 中文 / English / 日本語 · Collect existing artwork, preserve provenance, normalize assets",
+   "stars": 29,
+   "forks": 1,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "created": "2026-09-27",
+   "pushed": "2026-12-26",
+   "demo": "https://selinlee.github.io/ai-moe-atlas/",
+   "homepage": "https://selinlee.github.io/ai-moe-atlas/",
+   "bilibili": [
+    "BV1xCai6aE9g",
+    "BV14F1uzPEPH",
+    "BV1B51XzkEVV"
+   ],
+   "youtube": [],
+   "models": [],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/SelinLee/ai-moe-atlas/main/docs/screenshots/home-zh.webp",
+   "og": "https://opengraph.githubassets.com/1/SelinLee/ai-moe-atlas",
+   "families": []
+  },
+  {
    "repo": "zmrlft/world-execute-me-idea",
    "name": "world-execute-me-idea",
    "owner": "zmrlft",
@@ -372,34 +400,6 @@
    "form": "web",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/zmrlft/world-execute-me-idea",
-   "families": []
-  },
-  {
-   "repo": "SelinLee/ai-moe-atlas",
-   "name": "ai-moe-atlas",
-   "owner": "SelinLee",
-   "avatar": "https://avatars.githubusercontent.com/u/8092113?v=4",
-   "url": "https://github.com/SelinLee/ai-moe-atlas",
-   "description": "AI character atlas and asset toolkit · 中文 / English / 日本語 · Collect existing artwork, preserve provenance, normalize assets",
-   "stars": 28,
-   "forks": 1,
-   "language": "JavaScript",
-   "license": "NOASSERTION",
-   "created": "2026-09-27",
-   "pushed": "2026-12-26",
-   "demo": "https://selinlee.github.io/ai-moe-atlas/",
-   "homepage": "https://selinlee.github.io/ai-moe-atlas/",
-   "bilibili": [
-    "BV1xCai6aE9g",
-    "BV14F1uzPEPH",
-    "BV1B51XzkEVV"
-   ],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/SelinLee/ai-moe-atlas/main/docs/screenshots/home-zh.webp",
-   "og": "https://opengraph.githubassets.com/1/SelinLee/ai-moe-atlas",
    "families": []
   },
   {
@@ -644,13 +644,13 @@
    "owner": "GreenChennai",
    "avatar": "https://avatars.githubusercontent.com/u/33357929?v=4",
    "url": "https://github.com/GreenChennai/artboard",
-   "description": "HTML 海报工作室 —— AI Agent Skill:用 HTML/CSS 绘制平面设计级海报/KV/小红书封面/信息长图/名片/三折页/易拉宝,Playwright 渲染导出 PNG/GIF/MP4/PDF",
+   "description": "面向 AI Agent 的平面设计与代码动效工坊：HTML/CSS/SVG 确定性版骨与动画，Kiln 引擎直出 PNG/GIF/MP4/SVG/PDF/AI/PPTX 九格式，内置 Artboard Studio。 | AI Agent graphic design & motion studio: deterministic HTML/CSS/SVG layouts & animations, 9-format export via Kiln, with Artboard Studio.",
    "stars": 10,
    "forks": 0,
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-09-06",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-26",
    "demo": null,
    "homepage": null,
    "bilibili": [
@@ -1126,7 +1126,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -1295,7 +1295,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1648,6 +1648,34 @@
    "og": "https://opengraph.githubassets.com/1/skitse/awesome-ai-videos",
    "families": [
     "Claude"
+   ]
+  },
+  {
+   "repo": "AFMaiMing/world-execute-me-gemini-mv",
+   "name": "world-execute-me-gemini-mv",
+   "owner": "AFMaiMing",
+   "avatar": "https://avatars.githubusercontent.com/u/180620866?v=4",
+   "url": "https://github.com/AFMaiMing/world-execute-me-gemini-mv",
+   "description": "24-bit CRT Terminal MV (TUI) for Mili's world.execute(me); ",
+   "stars": 2,
+   "forks": 0,
+   "language": "Python",
+   "license": "MIT",
+   "created": "2026-12-26",
+   "pushed": "2026-12-26",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "Gemini"
+   ],
+   "maker": "ai",
+   "form": "terminal",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/AFMaiMing/world-execute-me-gemini-mv",
+   "families": [
+    "Gemini"
    ]
   },
   {
@@ -2944,6 +2972,36 @@
    "preview": "https://raw.githubusercontent.com/brian19109/world.ask-me-/main/docs/frames/cover.jpg",
    "og": "https://opengraph.githubassets.com/1/brian19109/world.ask-me-",
    "families": []
+  },
+  {
+   "repo": "pingguozhu071-sys/world-execute-me-gemini-mv",
+   "name": "world-execute-me-gemini-mv",
+   "owner": "pingguozhu071-sys",
+   "avatar": "https://avatars.githubusercontent.com/u/308231155?v=4",
+   "url": "https://github.com/pingguozhu071-sys/world-execute-me-gemini-mv",
+   "description": "Code-driven 4K 120/300fps animated MV for Mili's \"world.execute(me);\" built with Google Antigravity × Gemini (19k+ lines of WebGL2 GLSL shaders, Canvas2D 3D/4D geometry, 4-Ink SpriteFX & zero-readback GPU mastering).",
+   "stars": 1,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "created": "2026-12-26",
+   "pushed": "2026-12-26",
+   "demo": null,
+   "homepage": "https://youtu.be/xNNUQZ1w-V8",
+   "bilibili": [],
+   "youtube": [
+    "xNNUQZ1w-V8"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/pingguozhu071-sys/world-execute-me-gemini-mv/main/docs/preview/hero_cover_bipolar.jpg",
+   "og": "https://opengraph.githubassets.com/1/pingguozhu071-sys/world-execute-me-gemini-mv",
+   "families": [
+    "Gemini"
+   ]
   },
   {
    "repo": "2ndERROR/world.execute-me-",
@@ -5285,30 +5343,6 @@
    "form": "code",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/HMUG12/world-execute-neko",
-   "families": []
-  },
-  {
-   "repo": "dragona-tactica/Unidad-6-worl-execute-me",
-   "name": "Unidad-6-worl-execute-me",
-   "owner": "dragona-tactica",
-   "avatar": "https://avatars.githubusercontent.com/u/109930227?v=4",
-   "url": "https://github.com/dragona-tactica/Unidad-6-worl-execute-me",
-   "description": "",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "license": null,
-   "created": "2026-10-06",
-   "pushed": "2026-10-16",
-   "demo": "https://dragona-tactica.github.io/Unidad-6-worl-execute-me/",
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "unknown",
-   "form": "web",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/dragona-tactica/Unidad-6-worl-execute-me",
    "families": []
   },
   {
