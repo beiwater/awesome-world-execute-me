@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T05:41:45Z",
- "count": 302,
+ "generated": "2026-12-27T13:11:31Z",
+ "count": 304,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -9,8 +9,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 2005,
-   "forks": 158,
+   "stars": 2009,
+   "forks": 159,
    "language": "HTML",
    "license": "MIT",
    "created": "2026-04-11",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 777,
+   "stars": 781,
    "forks": 59,
    "language": "JavaScript",
    "license": "MIT",
@@ -63,7 +63,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 760,
+   "stars": 761,
    "forks": 68,
    "language": "Python",
    "license": "MIT",
@@ -950,6 +950,41 @@
    "families": []
   },
   {
+   "repo": "skitse/awesome-ai-videos",
+   "name": "awesome-ai-videos",
+   "owner": "skitse",
+   "avatar": "https://avatars.githubusercontent.com/u/66901934?v=4",
+   "url": "https://github.com/skitse/awesome-ai-videos",
+   "description": "用 AI 和代码做视频的开源仓库，带评分 · A scored list of repos for making videos with AI coding agents",
+   "stars": 4,
+   "forks": 0,
+   "language": "Python",
+   "license": "CC0-1.0",
+   "created": "2026-12-14",
+   "pushed": "2026-12-14",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1Sj4468EZz",
+    "BV1p14G65EKt",
+    "BV1qKnv6mE2E"
+   ],
+   "youtube": [
+    "3HjPatdeal4",
+    "HwTq25rbjhs"
+   ],
+   "models": [
+    "Claude Opus 5.5"
+   ],
+   "maker": "ai",
+   "form": "video",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/skitse/awesome-ai-videos",
+   "families": [
+    "Claude"
+   ]
+  },
+  {
    "repo": "LeonEthan/awesome-kimi-k3-2-flash-videos",
    "name": "awesome-kimi-k3-2-flash-videos",
    "owner": "LeonEthan",
@@ -1126,7 +1161,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-12-26",
+   "pushed": "2026-12-27",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -1295,7 +1330,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-26",
+   "pushed": "2026-12-27",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1614,41 +1649,6 @@
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/bigsuperplum/dancing-line-world-execute-me",
    "families": []
-  },
-  {
-   "repo": "skitse/awesome-ai-videos",
-   "name": "awesome-ai-videos",
-   "owner": "skitse",
-   "avatar": "https://avatars.githubusercontent.com/u/66901934?v=4",
-   "url": "https://github.com/skitse/awesome-ai-videos",
-   "description": "用 AI 和代码做视频的开源仓库，带评分 · A scored list of repos for making videos with AI coding agents",
-   "stars": 2,
-   "forks": 0,
-   "language": "Python",
-   "license": "CC0-1.0",
-   "created": "2026-12-14",
-   "pushed": "2026-12-14",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [
-    "BV1Sj4468EZz",
-    "BV1p14G65EKt",
-    "BV1qKnv6mE2E"
-   ],
-   "youtube": [
-    "3HjPatdeal4",
-    "HwTq25rbjhs"
-   ],
-   "models": [
-    "Claude Opus 5.5"
-   ],
-   "maker": "ai",
-   "form": "video",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/skitse/awesome-ai-videos",
-   "families": [
-    "Claude"
-   ]
   },
   {
    "repo": "AFMaiMing/world-execute-me-gemini-mv",
@@ -4081,6 +4081,30 @@
    "form": "web",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/UnionSploit/world-execute-me-lyric-mv",
+   "families": []
+  },
+  {
+   "repo": "KalerKaler/KalerKaler",
+   "name": "KalerKaler",
+   "owner": "KalerKaler",
+   "avatar": "https://avatars.githubusercontent.com/u/143926909?v=4",
+   "url": "https://github.com/KalerKaler/KalerKaler",
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": null,
+   "license": null,
+   "created": "2026-02-05",
+   "pushed": "2026-12-27",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "code",
+   "preview": "https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=30&letterSpacing=1.4px&duration=400&pause=1000&color=C216F7&center=true&vCenter=true&repeat=false&width=435&lines=Rajveer+Singh+Kaler",
+   "og": "https://opengraph.githubassets.com/1/KalerKaler/KalerKaler",
    "families": []
   },
   {
@@ -7754,6 +7778,32 @@
    "families": [
     "Gemini"
    ]
+  },
+  {
+   "repo": "JunKoProject/terminal-sea-tui",
+   "name": "terminal-sea-tui",
+   "owner": "JunKoProject",
+   "avatar": "https://avatars.githubusercontent.com/u/344514703?v=4",
+   "url": "https://github.com/JunKoProject/terminal-sea-tui",
+   "description": "Code-rendered TUI fan PV for Soba ni Irune: HTML5 Canvas, 1080p60 HTML film source. MIT code; CC BY-NC-SA 4.0 artwork.",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "created": "2026-12-27",
+   "pushed": "2026-12-27",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1xCai6aE9g"
+   ],
+   "youtube": [],
+   "models": [],
+   "maker": "unknown",
+   "form": "terminal",
+   "preview": "https://raw.githubusercontent.com/JunKoProject/terminal-sea-tui/main/docs/cover.jpg",
+   "og": "https://opengraph.githubassets.com/1/JunKoProject/terminal-sea-tui",
+   "families": []
   }
  ]
 }
