@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T22:15:47Z",
- "count": 303,
+ "generated": "2026-12-28T06:21:37Z",
+ "count": 304,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -95,7 +95,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25396929?v=4",
    "url": "https://github.com/yym8224961/world.execute-me-ascii",
    "description": "world.execute(me); —ascii",
-   "stars": 415,
+   "stars": 414,
    "forks": 33,
    "language": "Python",
    "license": null,
@@ -3067,7 +3067,7 @@
    "language": null,
    "license": null,
    "created": "2020-09-24",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7460,7 +7460,7 @@
    "language": null,
    "license": null,
    "created": "2026-12-15",
-   "pushed": "2026-12-22",
+   "pushed": "2026-12-27",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7780,6 +7780,38 @@
    "preview": "https://raw.githubusercontent.com/JunKoProject/terminal-sea-tui/main/docs/cover.jpg",
    "og": "https://opengraph.githubassets.com/1/JunKoProject/terminal-sea-tui",
    "families": []
+  },
+  {
+   "repo": "liyishui521/astra-tangent",
+   "name": "astra-tangent",
+   "owner": "liyishui521",
+   "avatar": "https://avatars.githubusercontent.com/u/244929059?v=4",
+   "url": "https://github.com/liyishui521/astra-tangent",
+   "description": "留一个空位 · Astra Tangent | 程序化动画 PV 渲染工程 · Canvas / WebGL · 1080p60 · 非官方同人作品",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "created": "2026-12-28",
+   "pushed": "2026-12-28",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [
+    "BV1ecywzxEMm",
+    "BV186pc65E68",
+    "BV1xCai6aE9g"
+   ],
+   "youtube": [],
+   "models": [
+    "Codex"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/liyishui521/astra-tangent/main/covers/B%E7%AB%99%E6%A8%AA%E7%89%88.png",
+   "og": "https://opengraph.githubassets.com/1/liyishui521/astra-tangent",
+   "families": [
+    "GPT / Codex"
+   ]
   }
  ]
 }

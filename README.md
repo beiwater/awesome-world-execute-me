@@ -179,10 +179,11 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [DeepShawn/world](https://github.com/DeepShawn/world) - 网页形式的二创作品. ★ 0.
 - [catopia-meow/world-execute-me-paper-theatre](https://github.com/catopia-meow/world-execute-me-paper-theatre) - PHASE \| Mili · world.execute(me); \| Noncommercial AI-assisted paper theatre, Canvas animation, layered cut-outs and a 60 fps offline renderer. ★ 0；AI 模型：未注明.
 - [Buer2007/world-execute-me-mv](https://github.com/Buer2007/world-execute-me-mv) - A procedural 3D WebGL, GLSL shader, kinetic typography &amp; Web Audio MV tribute to Mili's world.execute(me);. ★ 0；AI 模型：Gemini；[在线 demo](https://buer2007.github.io/world-execute-me-mv/).
+- [liyishui521/astra-tangent](https://github.com/liyishui521/astra-tangent) - 留一个空位 · Astra Tangent \| 程序化动画 PV 渲染工程 · Canvas / WebGL · 1080p60 · 非官方同人作品. ★ 0；AI 模型：Codex；[B站](https://www.bilibili.com/video/BV1ecywzxEMm).
 
 ### 终端 ASCII Terminal
 
-- [yym8224961/world.execute-me-ascii](https://github.com/yym8224961/world.execute-me-ascii) - World.execute(me); —ascii. ★ 415.
+- [yym8224961/world.execute-me-ascii](https://github.com/yym8224961/world.execute-me-ascii) - World.execute(me); —ascii. ★ 414.
 - [Kritzkingvoid/Execute.SingAlone-Me-](https://github.com/Kritzkingvoid/Execute.SingAlone-Me-) - Console animation from a song by @Mili. World.Execute(me); It's a nice song, you should listen to it. ★ 127；[YouTube](https://www.youtube.com/watch?v=uZJgKQ6dTc4).
 - [lvy010/world-execute-me-kimi](https://github.com/lvy010/world-execute-me-kimi) - 终端形式的二创作品. ★ 24；AI 模型：Kimi；[B站](https://www.bilibili.com/video/BV1A6HC6HEij).
 - [bilixxb/world-execute-me-ascii-rust](https://github.com/bilixxb/world-execute-me-ascii-rust) - World.execute(me); —ascii — Rewritten in Rust. ★ 21.
