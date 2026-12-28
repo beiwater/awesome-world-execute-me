@@ -60,8 +60,8 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 <!-- works:start -->
 ### 网页 Web
 
-- [Unclecheng-li/AI\_Animation](https://github.com/Unclecheng-li/AI_Animation) - 本项目整理了用于生成\[炫酷 HTML 动画网页\]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别. ★ 2010；AI 模型：未注明.
-- [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) - World.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞. ★ 784；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV186pc65E68).
+- [Unclecheng-li/AI\_Animation](https://github.com/Unclecheng-li/AI_Animation) - 本项目整理了用于生成\[炫酷 HTML 动画网页\]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别. ★ 2011；AI 模型：未注明.
+- [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) - World.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞. ★ 785；AI 模型：Claude；[B站](https://www.bilibili.com/video/BV186pc65E68).
 - [UM7lab/world.execute.me.html](https://github.com/UM7lab/world.execute.me.html) - Song world.execute (me) ; Presented in HTML. ★ 265.
 - [HuJK/world-execute-me-mv](https://github.com/HuJK/world-execute-me-mv) - 网页形式的二创作品. ★ 71；AI 模型：Claude, GPT；[YouTube](https://www.youtube.com/watch?v=q89Eze8hYSE).
 - [FrostNovaOrg/world-execute-web](https://github.com/FrostNovaOrg/world-execute-web) - The web player for a fully code-generated music video of Mili's "world.execute (me) ;": every frame rendered live in your browser. ★ 64.
@@ -102,6 +102,7 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [aoang-git/aoang-world.execute-me-](https://github.com/aoang-git/aoang-world.execute-me-) - 网页形式的二创作品. ★ 1；[B站](https://www.bilibili.com/video/BV1GQUkzEExB).
 - [brian19109/world.ask-me-](https://github.com/brian19109/world.ask-me-) - 网页形式的二创作品. ★ 1；[B站](https://www.bilibili.com/video/BV1xCai6aE9g).
 - [pingguozhu071-sys/world-execute-me-gemini-mv](https://github.com/pingguozhu071-sys/world-execute-me-gemini-mv) - Code-driven 4K 120/300fps animated MV for Mili's "world.execute(me);" built with Google Antigravity × Gemini (19k+ lines of WebGL2 GLSL shaders, Canvas2D 3D/4D geometry, 4-Ink SpriteFX &amp; zero-readback GPU mastering). ★ 1；AI 模型：Gemini；[YouTube](https://www.youtube.com/watch?v=xNNUQZ1w-V8).
+- [liyishui521/astra-tangent](https://github.com/liyishui521/astra-tangent) - 留一个空位 · Astra Tangent \| 程序化动画 PV 渲染工程 · Canvas / WebGL · 1080p60 · 非官方同人作品. ★ 1；AI 模型：Codex；[B站](https://www.bilibili.com/video/BV1ecywzxEMm).
 - [monSteRhhe/world.execute.me-PV-codeScrolling-Demo](https://github.com/monSteRhhe/world.execute.me-PV-codeScrolling-Demo) - Js/jq写的world.execute(me); PV的代码滚动. ★ 0；制作：手写；[在线 demo](https://monsterhhe.github.io/world.execute.me-PV-codeScrolling-Demo/).
 - [world-executed/world-executed.github.io](https://github.com/world-executed/world-executed.github.io) - 网页形式的二创作品. ★ 0；[在线 demo](https://world-executed.github.io/).
 - [meowlok327/w.eme](https://github.com/meowlok327/w.eme) - 网页形式的二创作品. ★ 0；[在线 demo](https://meowlok327.github.io/w.eme/)；[YouTube](https://www.youtube.com/watch?v=ESx_hy1n7HA).
@@ -179,7 +180,6 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [DeepShawn/world](https://github.com/DeepShawn/world) - 网页形式的二创作品. ★ 0.
 - [catopia-meow/world-execute-me-paper-theatre](https://github.com/catopia-meow/world-execute-me-paper-theatre) - PHASE \| Mili · world.execute(me); \| Noncommercial AI-assisted paper theatre, Canvas animation, layered cut-outs and a 60 fps offline renderer. ★ 0；AI 模型：未注明.
 - [Buer2007/world-execute-me-mv](https://github.com/Buer2007/world-execute-me-mv) - A procedural 3D WebGL, GLSL shader, kinetic typography &amp; Web Audio MV tribute to Mili's world.execute(me);. ★ 0；AI 模型：Gemini；[在线 demo](https://buer2007.github.io/world-execute-me-mv/).
-- [liyishui521/astra-tangent](https://github.com/liyishui521/astra-tangent) - 留一个空位 · Astra Tangent \| 程序化动画 PV 渲染工程 · Canvas / WebGL · 1080p60 · 非官方同人作品. ★ 0；AI 模型：Codex；[B站](https://www.bilibili.com/video/BV1ecywzxEMm).
 
 ### 终端 ASCII Terminal
 
@@ -212,7 +212,6 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [KKBK-233/world-execute-me-ascii-cross-platform](https://github.com/KKBK-233/world-execute-me-ascii-cross-platform) - Windows/Linux adaptation of yym8224961/world.execute-me-ascii. ★ 1.
 - [yifanchen12/wrap-me-in-plastic-gpt-codex-pv](https://github.com/yifanchen12/wrap-me-in-plastic-gpt-codex-pv) - GPT x Codex pixel PV adaptation of MisakaZentai/world-execute-me-dsh-pv. Generated key-pose animation; Wrap Me In Plastic audio supplied separately. ★ 1；AI 模型：GPT, Codex；[B站](https://www.bilibili.com/video/BV1xCai6aE9g).
 - [Alice-Marx/dsh-mv-cli](https://github.com/Alice-Marx/dsh-mv-cli) - DeepSeek Harness plugin: terminal-style world.execute(me); MV (canvas port of world.execute-me-ascii, with permission) + embedded MV terminal. Unofficial fan work; no media bundled. ★ 1.
-- [KurohaneKaoruko/AI-MusicVideo](https://github.com/KurohaneKaoruko/AI-MusicVideo) - 一些用AI做的音乐短片. ★ 1；AI 模型：未注明.
 - [MingHuanYue/world-execute-me-tui](https://github.com/MingHuanYue/world-execute-me-tui) - A two-column TUI music MV rendered frame-by-frame in Python - every frame is a pure function of time f(t). Pillow + ffmpeg, no editing software. ★ 1；[B站](https://www.bilibili.com/video/BV1xCai6aE9g).
 - [penyuhao/terminal-opera](https://github.com/penyuhao/terminal-opera) - 终端形式的二创作品. ★ 1.
 - [Minghao-Fan/world-execute-cmd](https://github.com/Minghao-Fan/world-execute-cmd) - 终端形式的二创作品. ★ 1；AI 模型：未注明；[B站](https://www.bilibili.com/video/BV1xCai6aE9g).
@@ -342,7 +341,7 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [youshengyueye523-code/world-execute-web](https://github.com/youshengyueye523-code/world-execute-web) - 代码实现形式的二创作品. ★ 0.
 - [HMUG12/world-execute-neko](https://github.com/HMUG12/world-execute-neko) - 代码实现形式的二创作品. ★ 0.
 - [A4942602724/world-execute-me-pv](https://github.com/A4942602724/world-execute-me-pv) - Code-rendered ink-wash PV pipeline (Python/Playwright/Blender). ★ 0.
-- [dalibor-osu/storyboard\_editor](https://github.com/dalibor-osu/storyboard_editor) - 代码实现形式的二创作品. ★ 0.
+- [dalibor-osu/storyboard\_editor](https://github.com/dalibor-osu/storyboard_editor) - Editor for osu! storyboards utilizing Luau and real-time rendering - WIP. ★ 0.
 - [leexamp/world.execute-me--fxtk](https://github.com/leexamp/world.execute-me--fxtk) - 她实现了自己的世界. ★ 0；AI 模型：未注明.
 - [ryougishiki27340-lang/world-execute-me-universe](https://github.com/ryougishiki27340-lang/world-execute-me-universe) - World.execute(me); - deterministic code-rendered fan MV (silent releases only). ★ 0.
 - [seasnakes/seasnake-benchmark](https://github.com/seasnakes/seasnake-benchmark) - SeaSnake 的 AI 能力测试用例合集（awesome list 风格）. ★ 0；AI 模型：未注明；[B站](https://www.bilibili.com/video/BV1RHhU63ESq).
