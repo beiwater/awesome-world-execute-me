@@ -71,7 +71,6 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [Sy2RK/DeepSeek-V4-Flash-Vision-Exp-World.Execute-me-](https://github.com/Sy2RK/DeepSeek-V4-Flash-Vision-Exp-World.Execute-me-) - 网页形式的二创作品. ★ 6；AI 模型：DeepSeek V4 Flash.
 - [seasnakes/world.execute-me-wallpaper](https://github.com/seasnakes/world.execute-me-wallpaper) - B站《Opus5.5 一句话生成 world.execute(me); mv》配套网页源码. ★ 5；AI 模型：Claude Opus 5.5；[B站](https://www.bilibili.com/video/BV1RHhU63ESq).
 - [bywenshu/world-execute-me](https://github.com/bywenshu/world-execute-me) - 网页形式的二创作品. ★ 4.
-- [eugenewang5425/world-execute-me](https://github.com/eugenewang5425/world-execute-me) - Code-rendered world.execute(me); MV — native 4K/60fps, Canvas 2D + WebGL2 + GLSL, storyboards and rendering pipeline. ★ 3；AI 模型：Codex.
 - [Tkingxiao/deepseek-world-execute-me-crt](https://github.com/Tkingxiao/deepseek-world-execute-me-crt) - 网页形式的二创作品. ★ 3；AI 模型：DeepSeek.
 - [beiwater/awesome-world-execute-me](https://github.com/beiwater/awesome-world-execute-me) - World.execute(gallery); — Mili《world.execute(me);》GitHub 二创作品馆：网页 / 终端 / PV / AI 擂台，自动更新. ★ 3；AI 模型：DeepSeek V4.1 Flash, GPT-6 Astra, GPT-6, GPT-6 Ultra；[在线 demo](https://beiwater.github.io/awesome-world-execute-me/)；[B站](https://www.bilibili.com/video/BV1xCai6aE9g)；[YouTube](https://www.youtube.com/watch?v=q89Eze8hYSE).
 - [blueink66/world-execute-me](https://github.com/blueink66/world-execute-me) - World.execute(me); 网页版 PV — 动态可视化 MV. ★ 3.
@@ -179,6 +178,7 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [DeepShawn/world](https://github.com/DeepShawn/world) - 网页形式的二创作品. ★ 0.
 - [catopia-meow/world-execute-me-paper-theatre](https://github.com/catopia-meow/world-execute-me-paper-theatre) - PHASE \| Mili · world.execute(me); \| Noncommercial AI-assisted paper theatre, Canvas animation, layered cut-outs and a 60 fps offline renderer. ★ 0；AI 模型：未注明.
 - [Buer2007/world-execute-me-mv](https://github.com/Buer2007/world-execute-me-mv) - A procedural 3D WebGL, GLSL shader, kinetic typography &amp; Web Audio MV tribute to Mili's world.execute(me);. ★ 0；AI 模型：Gemini；[在线 demo](https://buer2007.github.io/world-execute-me-mv/).
+- [CoirRaincoat/world-execute-me-gpt-pv-crc](https://github.com/CoirRaincoat/world-execute-me-gpt-pv-crc) - World.execute(me); • LOVE \| PV animation, production files and renders. ★ 0；AI 模型：GPT.
 - [sunnm111/orbit-ink](https://github.com/sunnm111/orbit-ink) - A Dance of Fire and Ice × Remotion — world.execute(me);. ★ 0.
 - [yuguai008-art/world-execute-me-constructivism-pv](https://github.com/yuguai008-art/world-execute-me-constructivism-pv) - Constructivist kinetic typography PV for world.execute(me); powered by Gemini 4 Neon (MIT). ★ 0；AI 模型：Gemini 4；[B站](https://www.bilibili.com/video/BV1NQ2kzhEPd).
 
@@ -197,6 +197,7 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [fangchudark/world-execute-me](https://github.com/fangchudark/world-execute-me) - The Godot C# implementation of "Mili - world.execute(me)" that plays like the source MV in three different styles. ★ 4；[YouTube](https://www.youtube.com/watch?v=ESx_hy1n7HA).
 - [tomokaitoh/world.execute\_me](https://github.com/tomokaitoh/world.execute_me) - 使用python在终端播放 world.execute(me);. ★ 3.
 - [ITyaolin/world-execute-me-mv](https://github.com/ITyaolin/world-execute-me-mv) - Terminal ASCII-art music video for Mili world.execute (me); — one C program, 49 scenes, no video files. ★ 3.
+- [eugenewang5425/world-execute-me](https://github.com/eugenewang5425/world-execute-me) - 《World.execute(me);》音乐影像的程序化渲染项目。使用 Canvas 2D、WebGL2 和 GLSL 生成终端、粒子和空间几何动画，支持 4K 60 fps 逐帧渲染. ★ 3；AI 模型：Codex.
 - [Chih-Kai-Wang/world-execute-me-claude-code](https://github.com/Chih-Kai-Wang/world-execute-me-claude-code) - World.execute(me); as a Claude Code session, played live in your terminal — an unofficial fan PV (pure Node, no dependencies). ★ 3；AI 模型：未注明；[B站](https://www.bilibili.com/video/BV1xFHi6vEBq)；[YouTube](https://www.youtube.com/watch?v=iEsGiRECytY).
 - [XYX-CN/GPT6.2Astra-world-execute-me](https://github.com/XYX-CN/GPT6.2Astra-world-execute-me) - Astra 终端音乐影像 · 第四次修订 \| Python, Canvas &amp; FFmpeg. ★ 3；AI 模型：GPT-6.2 Astra.
 - [BreadS00/world-execute-me-terminal-mv](https://github.com/BreadS00/world-execute-me-terminal-mv) - 终端形式的二创作品. ★ 2；[B站](https://www.bilibili.com/video/BV1pGYc6fERv).
@@ -285,7 +286,7 @@ Mili《world.execute(me);》的非官方同人作品馆，收录 GitHub 上的�
 - [daun-io/world.execute.me.py](https://github.com/daun-io/world.execute.me.py) - Python implementation of Mili - world.execute(me). ★ 155；制作：手写；[YouTube](https://www.youtube.com/watch?v=ESx_hy1n7HA).
 - [alipbudiman/sustain-and-World.Execute-me-but-in-py3](https://github.com/alipbudiman/sustain-and-World.Execute-me-but-in-py3) - Sustain++ and World.Execute(me); but in py3. ★ 43；制作：手写；[YouTube](https://www.youtube.com/watch?v=OnWktOJHrjQ).
 - [DeflatedPickle/GodDrinksJava](https://github.com/DeflatedPickle/GodDrinksJava) - A somewhat working project of the code found in the "world.execute(me);" music video by Mili. ★ 40；制作：手写.
-- [Tests4gptplay/ai-gijinka-art-world](https://github.com/Tests4gptplay/ai-gijinka-art-world) - AI 娘二创视觉设定与世界观资料库（研究工作区）. ★ 24；AI 模型：未注明.
+- [Tests4gptplay/ai-gijinka-art-world](https://github.com/Tests4gptplay/ai-gijinka-art-world) - AI 娘二创视觉设定与世界观资料库（研究工作区）. ★ 25；AI 模型：未注明.
 - [LeonspaceX/world-execute-me](https://github.com/LeonspaceX/world-execute-me) - 代码实现形式的二创作品. ★ 15；[YouTube](https://www.youtube.com/watch?v=ESx_hy1n7HA).
 - [OyogurtO/GodDrinksJava](https://github.com/OyogurtO/GodDrinksJava) - Java implementation of Mili - world.execute(me);. ★ 12；[B站](https://www.bilibili.com/video/BV1aa4y1y7dU).
 - [coolbat/awesome-opus-5.5-usecase](https://github.com/coolbat/awesome-opus-5.5-usecase) - Awesome list of Claude Opus 5.5 demos — games, 3D, films, agents — curated from GitHub, X, and HN. ★ 10；AI 模型：Claude Opus 5.5；[YouTube](https://www.youtube.com/watch?v=EnmpDgFD3OI).

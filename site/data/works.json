@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T14:21:07Z",
- "count": 305,
+ "generated": "2026-12-30T23:39:11Z",
+ "count": 306,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -403,6 +403,30 @@
    "families": []
   },
   {
+   "repo": "Tests4gptplay/ai-gijinka-art-world",
+   "name": "ai-gijinka-art-world",
+   "owner": "Tests4gptplay",
+   "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
+   "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
+   "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
+   "stars": 25,
+   "forks": 2,
+   "language": null,
+   "license": "NOASSERTION",
+   "created": "2026-10-18",
+   "pushed": "2026-12-30",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "ai",
+   "form": "code",
+   "preview": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/assets/zipzippipe/2026-12-30/kling-reference-preview.jpg",
+   "og": "https://opengraph.githubassets.com/1/Tests4gptplay/ai-gijinka-art-world",
+   "families": []
+  },
+  {
    "repo": "lvy010/world-execute-me-kimi",
    "name": "world-execute-me-kimi",
    "owner": "lvy010",
@@ -431,30 +455,6 @@
    "families": [
     "Kimi"
    ]
-  },
-  {
-   "repo": "Tests4gptplay/ai-gijinka-art-world",
-   "name": "ai-gijinka-art-world",
-   "owner": "Tests4gptplay",
-   "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
-   "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
-   "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
-   "stars": 24,
-   "forks": 2,
-   "language": null,
-   "license": "NOASSERTION",
-   "created": "2026-10-18",
-   "pushed": "2026-12-30",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "code",
-   "preview": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/assets/zipzippipe/2026-12-30/kling-reference-preview.jpg",
-   "og": "https://opengraph.githubassets.com/1/Tests4gptplay/ai-gijinka-art-world",
-   "families": []
   },
   {
    "repo": "Galen563/world.execute-me",
@@ -1070,13 +1070,13 @@
    "owner": "eugenewang5425",
    "avatar": "https://avatars.githubusercontent.com/u/110992772?v=4",
    "url": "https://github.com/eugenewang5425/world-execute-me",
-   "description": "Code-rendered world.execute(me); MV — native 4K/60fps, Canvas 2D + WebGL2 + GLSL, storyboards and rendering pipeline.",
+   "description": "《world.execute(me);》音乐影像的程序化渲染项目。使用 Canvas 2D、WebGL2 和 GLSL 生成终端、粒子和空间几何动画，支持 4K 60 fps 逐帧渲染。",
    "stars": 3,
    "forks": 0,
    "language": "JavaScript",
    "license": null,
    "created": "2026-09-29",
-   "pushed": "2026-09-29",
+   "pushed": "2026-12-30",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1085,7 +1085,7 @@
     "Codex"
    ],
    "maker": "ai",
-   "form": "web",
+   "form": "terminal",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/eugenewang5425/world-execute-me",
    "families": [
@@ -7740,6 +7740,34 @@
    "preview": "https://raw.githubusercontent.com/JunKoProject/terminal-sea-tui/main/docs/cover.jpg",
    "og": "https://opengraph.githubassets.com/1/JunKoProject/terminal-sea-tui",
    "families": []
+  },
+  {
+   "repo": "CoirRaincoat/world-execute-me-gpt-pv-crc",
+   "name": "world-execute-me-gpt-pv-crc",
+   "owner": "CoirRaincoat",
+   "avatar": "https://avatars.githubusercontent.com/u/235090288?v=4",
+   "url": "https://github.com/CoirRaincoat/world-execute-me-gpt-pv-crc",
+   "description": "world.execute(me); • LOVE | PV animation, production files and renders",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": null,
+   "created": "2026-12-29",
+   "pushed": "2026-12-29",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "GPT"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/CoirRaincoat/world-execute-me-gpt-pv-crc/main/WORLD_EXECUTE_ME/LOVE/takes/Legato/studies/player/cover.jpg",
+   "og": "https://opengraph.githubassets.com/1/CoirRaincoat/world-execute-me-gpt-pv-crc",
+   "families": [
+    "GPT / Codex"
+   ]
   },
   {
    "repo": "sunnm111/orbit-ink",
