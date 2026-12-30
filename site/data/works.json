@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T19:58:14Z",
- "count": 303,
+ "generated": "2026-12-30T06:17:44Z",
+ "count": 304,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 2012,
+   "stars": 2014,
    "forks": 159,
    "language": "HTML",
    "license": "MIT",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 789,
+   "stars": 791,
    "forks": 60,
    "language": "JavaScript",
    "license": "MIT",
@@ -433,6 +433,30 @@
    ]
   },
   {
+   "repo": "Tests4gptplay/ai-gijinka-art-world",
+   "name": "ai-gijinka-art-world",
+   "owner": "Tests4gptplay",
+   "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
+   "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
+   "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
+   "stars": 24,
+   "forks": 2,
+   "language": null,
+   "license": "NOASSERTION",
+   "created": "2026-10-18",
+   "pushed": "2026-12-30",
+   "demo": null,
+   "homepage": null,
+   "bilibili": [],
+   "youtube": [],
+   "models": [],
+   "maker": "ai",
+   "form": "code",
+   "preview": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/assets/zipzippipe/2026-12-30/kling-reference-preview.jpg",
+   "og": "https://opengraph.githubassets.com/1/Tests4gptplay/ai-gijinka-art-world",
+   "families": []
+  },
+  {
    "repo": "Galen563/world.execute-me",
    "name": "world.execute-me",
    "owner": "Galen563",
@@ -459,30 +483,6 @@
    "families": [
     "DeepSeek"
    ]
-  },
-  {
-   "repo": "Tests4gptplay/ai-gijinka-art-world",
-   "name": "ai-gijinka-art-world",
-   "owner": "Tests4gptplay",
-   "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
-   "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
-   "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
-   "stars": 23,
-   "forks": 2,
-   "language": null,
-   "license": "NOASSERTION",
-   "created": "2026-10-18",
-   "pushed": "2026-12-25",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "ai",
-   "form": "code",
-   "preview": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/main/assets/fuzhu-ai-chan/7615428/christmas/muse-gift-list.png",
-   "og": "https://opengraph.githubassets.com/1/Tests4gptplay/ai-gijinka-art-world",
-   "families": []
   },
   {
    "repo": "bilixxb/world-execute-me-ascii-rust",
@@ -3075,7 +3075,7 @@
    "language": null,
    "license": null,
    "created": "2020-09-24",
-   "pushed": "2026-12-29",
+   "pushed": "2026-12-30",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7788,6 +7788,36 @@
    "preview": "https://raw.githubusercontent.com/sunnm111/orbit-ink/main/docs/cover.jpg",
    "og": "https://opengraph.githubassets.com/1/sunnm111/orbit-ink",
    "families": []
+  },
+  {
+   "repo": "yuguai008-art/world-execute-me-constructivism-pv",
+   "name": "world-execute-me-constructivism-pv",
+   "owner": "yuguai008-art",
+   "avatar": "https://avatars.githubusercontent.com/u/360098786?v=4",
+   "url": "https://github.com/yuguai008-art/world-execute-me-constructivism-pv",
+   "description": "Constructivist kinetic typography PV for world.execute(me); powered by Gemini 4 Neon (MIT)",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "created": "2026-12-30",
+   "pushed": "2026-12-30",
+   "demo": null,
+   "homepage": "https://www.bilibili.com/video/BV1NQ2kzhEPd/?share_source=copy_web&vd_source=f9a6a61bec4472161ec824d18dc27196",
+   "bilibili": [
+    "BV1NQ2kzhEPd"
+   ],
+   "youtube": [],
+   "models": [
+    "Gemini 4"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/yuguai008-art/world-execute-me-constructivism-pv/main/docs/previews/master_16frames.png",
+   "og": "https://opengraph.githubassets.com/1/yuguai008-art/world-execute-me-constructivism-pv",
+   "families": [
+    "Gemini"
+   ]
   }
  ]
 }
