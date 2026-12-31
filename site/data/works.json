@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:15:07Z",
+ "generated": "2026-12-31T14:30:32Z",
  "count": 306,
  "works": [
   {
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 2017,
+   "stars": 2019,
    "forks": 159,
    "language": "HTML",
    "license": "MIT",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 792,
+   "stars": 795,
    "forks": 60,
    "language": "JavaScript",
    "license": "MIT",
@@ -63,7 +63,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 763,
+   "stars": 764,
    "forks": 68,
    "language": "Python",
    "license": "MIT",
@@ -95,7 +95,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25396929?v=4",
    "url": "https://github.com/yym8224961/world.execute-me-ascii",
    "description": "world.execute(me); —ascii",
-   "stars": 414,
+   "stars": 415,
    "forks": 33,
    "language": "Python",
    "license": null,
@@ -283,7 +283,7 @@
    "language": "JavaScript",
    "license": "GPL-3.0",
    "created": "2026-09-05",
-   "pushed": "2026-12-26",
+   "pushed": "2026-12-31",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -362,7 +362,7 @@
    "language": "JavaScript",
    "license": "NOASSERTION",
    "created": "2026-09-27",
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "demo": "https://selinlee.github.io/ai-moe-atlas/",
    "homepage": "https://selinlee.github.io/ai-moe-atlas/",
    "bilibili": [
@@ -409,7 +409,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/18232618?v=4",
    "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
    "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
-   "stars": 25,
+   "stars": 27,
    "forks": 3,
    "language": null,
    "license": "NOASSERTION",
@@ -1161,7 +1161,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -1211,6 +1211,34 @@
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/blueink66/world-execute-me",
    "families": []
+  },
+  {
+   "repo": "aimvgg/awesome-ai-music-video-generators",
+   "name": "awesome-ai-music-video-generators",
+   "owner": "aimvgg",
+   "avatar": "https://avatars.githubusercontent.com/u/342316014?v=4",
+   "url": "https://github.com/aimvgg/awesome-ai-music-video-generators",
+   "description": "AI music video generators: open-source frameworks and skills for Claude Code, hosted video generators and song generators, with the videos made with each. Submit yours by pull request.",
+   "stars": 3,
+   "forks": 5,
+   "language": null,
+   "license": "CC-BY-4.0",
+   "created": "2026-10-14",
+   "pushed": "2026-12-31",
+   "demo": null,
+   "homepage": "https://aimv.gg",
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "Claude Opus 5.5"
+   ],
+   "maker": "ai",
+   "form": "code",
+   "preview": null,
+   "og": "https://opengraph.githubassets.com/1/aimvgg/awesome-ai-music-video-generators",
+   "families": [
+    "Claude"
+   ]
   },
   {
    "repo": "XYX-CN/GPT6.2Astra-world-execute-me",
@@ -1330,7 +1358,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -1547,34 +1575,6 @@
    "preview": "https://raw.githubusercontent.com/Mentha-Azure/kine-video/master/docs/media/hero-world-execute-me.gif",
    "og": "https://opengraph.githubassets.com/1/Mentha-Azure/kine-video",
    "families": []
-  },
-  {
-   "repo": "YouBaoWW/NancyLu-world-execute-pv",
-   "name": "NancyLu-world-execute-pv",
-   "owner": "YouBaoWW",
-   "avatar": "https://avatars.githubusercontent.com/u/333712909?v=4",
-   "url": "https://github.com/YouBaoWW/NancyLu-world-execute-pv",
-   "description": "NancyLu fan PV for world.execute(me); — deterministic Canvas/WebGL2 rendering, lyric conversations, camera motion, character assets and complete creation prompts.",
-   "stars": 2,
-   "forks": 0,
-   "language": "JavaScript",
-   "license": "MIT",
-   "created": "2026-10-23",
-   "pushed": "2026-10-23",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [
-    "Codex"
-   ],
-   "maker": "ai",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/YouBaoWW/NancyLu-world-execute-pv/main/docs/images/cover.png",
-   "og": "https://opengraph.githubassets.com/1/YouBaoWW/NancyLu-world-execute-pv",
-   "families": [
-    "GPT / Codex"
-   ]
   },
   {
    "repo": "xunfe/mv-renderer",
@@ -7862,7 +7862,7 @@
    "language": "Rust",
    "license": "MIT",
    "created": "2026-12-30",
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "demo": null,
    "homepage": null,
    "bilibili": [],
