@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:39:11Z",
+ "generated": "2026-12-31T06:15:07Z",
  "count": 306,
  "works": [
   {
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 2015,
+   "stars": 2017,
    "forks": 159,
    "language": "HTML",
    "license": "MIT",
@@ -410,7 +410,7 @@
    "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world",
    "description": "AI 娘二创视觉设定与世界观资料库（研究工作区）",
    "stars": 25,
-   "forks": 2,
+   "forks": 3,
    "language": null,
    "license": "NOASSERTION",
    "created": "2026-10-18",
@@ -3040,6 +3040,36 @@
    ]
   },
   {
+   "repo": "yuguai008-art/world-execute-me-constructivism-pv",
+   "name": "world-execute-me-constructivism-pv",
+   "owner": "yuguai008-art",
+   "avatar": "https://avatars.githubusercontent.com/u/360098786?v=4",
+   "url": "https://github.com/yuguai008-art/world-execute-me-constructivism-pv",
+   "description": "Constructivist kinetic typography PV for world.execute(me); powered by Gemini 4 Neon (MIT)",
+   "stars": 1,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": "MIT",
+   "created": "2026-12-30",
+   "pushed": "2026-12-30",
+   "demo": null,
+   "homepage": "https://www.bilibili.com/video/BV1NQ2kzhEPd/?share_source=copy_web&vd_source=f9a6a61bec4472161ec824d18dc27196",
+   "bilibili": [
+    "BV1NQ2kzhEPd"
+   ],
+   "youtube": [],
+   "models": [
+    "Gemini 4"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/yuguai008-art/world-execute-me-constructivism-pv/main/docs/previews/master_16frames.png",
+   "og": "https://opengraph.githubassets.com/1/yuguai008-art/world-execute-me-constructivism-pv",
+   "families": [
+    "Gemini"
+   ]
+  },
+  {
    "repo": "2ndERROR/world.execute-me-",
    "name": "world.execute-me-",
    "owner": "2ndERROR",
@@ -3075,7 +3105,7 @@
    "language": null,
    "license": null,
    "created": "2020-09-24",
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -6976,7 +7006,7 @@
    "language": null,
    "license": null,
    "created": "2026-11-27",
-   "pushed": "2026-12-29",
+   "pushed": "2026-12-31",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -7805,7 +7835,7 @@
    "language": "C",
    "license": "NOASSERTION",
    "created": "2026-12-30",
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "demo": null,
    "homepage": null,
    "bilibili": [
@@ -7843,36 +7873,6 @@
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/tzykv1n/world-execute-me",
    "families": []
-  },
-  {
-   "repo": "yuguai008-art/world-execute-me-constructivism-pv",
-   "name": "world-execute-me-constructivism-pv",
-   "owner": "yuguai008-art",
-   "avatar": "https://avatars.githubusercontent.com/u/360098786?v=4",
-   "url": "https://github.com/yuguai008-art/world-execute-me-constructivism-pv",
-   "description": "Constructivist kinetic typography PV for world.execute(me); powered by Gemini 4 Neon (MIT)",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "license": "MIT",
-   "created": "2026-12-30",
-   "pushed": "2026-12-30",
-   "demo": null,
-   "homepage": "https://www.bilibili.com/video/BV1NQ2kzhEPd/?share_source=copy_web&vd_source=f9a6a61bec4472161ec824d18dc27196",
-   "bilibili": [
-    "BV1NQ2kzhEPd"
-   ],
-   "youtube": [],
-   "models": [
-    "Gemini 4"
-   ],
-   "maker": "ai",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/yuguai008-art/world-execute-me-constructivism-pv/main/docs/previews/master_16frames.png",
-   "og": "https://opengraph.githubassets.com/1/yuguai008-art/world-execute-me-constructivism-pv",
-   "families": [
-    "Gemini"
-   ]
   }
  ]
 }
