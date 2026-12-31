@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T14:30:32Z",
- "count": 306,
+ "generated": "2026-12-31T23:34:51Z",
+ "count": 305,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -10,7 +10,7 @@
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
    "stars": 2019,
-   "forks": 159,
+   "forks": 160,
    "language": "HTML",
    "license": "MIT",
    "created": "2026-04-11",
@@ -5968,30 +5968,6 @@
    "form": "web",
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/DDFLY2025/TeleAgent-world.execute-me-",
-   "families": []
-  },
-  {
-   "repo": "JeffeyChou/cueframe-examples",
-   "name": "cueframe-examples",
-   "owner": "JeffeyChou",
-   "avatar": "https://avatars.githubusercontent.com/u/90391082?v=4",
-   "url": "https://github.com/JeffeyChou/cueframe-examples",
-   "description": "",
-   "stars": 0,
-   "forks": 0,
-   "language": "TypeScript",
-   "license": "MIT",
-   "created": "2026-10-17",
-   "pushed": "2026-12-23",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "unknown",
-   "form": "web",
-   "preview": "https://raw.githubusercontent.com/JeffeyChou/cueframe-examples/main/examples/style-comic/preview.webp",
-   "og": "https://opengraph.githubassets.com/1/JeffeyChou/cueframe-examples",
    "families": []
   },
   {
