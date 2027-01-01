@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T23:34:51Z",
- "count": 305,
+ "generated": "2027-01-01T06:49:45Z",
+ "count": 304,
  "works": [
   {
    "repo": "Unclecheng-li/AI_Animation",
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 2019,
+   "stars": 2020,
    "forks": 160,
    "language": "HTML",
    "license": "MIT",
@@ -33,7 +33,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 795,
+   "stars": 796,
    "forks": 60,
    "language": "JavaScript",
    "license": "MIT",
@@ -3105,7 +3105,7 @@
    "language": null,
    "license": null,
    "created": "2020-09-24",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -5204,34 +5204,6 @@
    "preview": null,
    "og": "https://opengraph.githubassets.com/1/revelune/worldexecute-tui-mv",
    "families": []
-  },
-  {
-   "repo": "KaedeharaKazuha1029/world.execute-me-opus5.5-1",
-   "name": "world.execute-me-opus5.5-1",
-   "owner": "KaedeharaKazuha1029",
-   "avatar": "https://avatars.githubusercontent.com/u/300164896?v=4",
-   "url": "https://github.com/KaedeharaKazuha1029/world.execute-me-opus5.5-1",
-   "description": "",
-   "stars": 0,
-   "forks": 0,
-   "language": null,
-   "license": null,
-   "created": "2026-10-04",
-   "pushed": "2026-10-04",
-   "demo": null,
-   "homepage": null,
-   "bilibili": [],
-   "youtube": [],
-   "models": [
-    "Claude Opus 5.5"
-   ],
-   "maker": "ai",
-   "form": "code",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/KaedeharaKazuha1029/world.execute-me-opus5.5-1",
-   "families": [
-    "Claude"
-   ]
   },
   {
    "repo": "Chaosnap/world-execute-me",
