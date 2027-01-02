@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:04:38Z",
+ "generated": "2027-01-02T13:40:21Z",
  "count": 305,
  "works": [
   {
@@ -9,7 +9,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/55303635?v=4",
    "url": "https://github.com/Unclecheng-li/AI_Animation",
    "description": "本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。",
-   "stars": 2025,
+   "stars": 2028,
    "forks": 160,
    "language": "HTML",
    "license": "MIT",
@@ -33,8 +33,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/233780972?v=4",
    "url": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv",
    "description": "world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。",
-   "stars": 797,
-   "forks": 60,
+   "stars": 798,
+   "forks": 61,
    "language": "JavaScript",
    "license": "MIT",
    "created": "2026-10-06",
@@ -63,7 +63,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/47909752?v=4",
    "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Code-rendered TUI fan PV for Mili world.execute(me); with a DeepSeek Harness-style chat window. MIT code; CC BY-NC-SA 4.0 artwork.",
-   "stars": 765,
+   "stars": 766,
    "forks": 68,
    "language": "Python",
    "license": "MIT",
@@ -1161,7 +1161,7 @@
    "language": "Python",
    "license": "CC0-1.0",
    "created": "2026-10-04",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "demo": "https://beiwater.github.io/awesome-world-execute-me/",
    "homepage": "https://beiwater.github.io/awesome-world-execute-me/",
    "bilibili": [
@@ -1358,7 +1358,7 @@
    "language": "Python",
    "license": "NOASSERTION",
    "created": "2026-08-15",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "demo": null,
    "homepage": null,
    "bilibili": [],
@@ -6769,30 +6769,6 @@
    "families": []
   },
   {
-   "repo": "byronwai/lr-sidecar",
-   "name": "lr-sidecar",
-   "owner": "byronwai",
-   "avatar": "https://avatars.githubusercontent.com/u/12807116?v=4",
-   "url": "https://github.com/byronwai/lr-sidecar",
-   "description": "Browser-based Lightroom sidecar compiler and animated Reel exporter",
-   "stars": 0,
-   "forks": 0,
-   "language": "JavaScript",
-   "license": "Apache-2.0",
-   "created": "2026-11-17",
-   "pushed": "2026-12-12",
-   "demo": null,
-   "homepage": "https://lr-sidecar.byronwai.workers.dev/",
-   "bilibili": [],
-   "youtube": [],
-   "models": [],
-   "maker": "unknown",
-   "form": "web",
-   "preview": null,
-   "og": "https://opengraph.githubassets.com/1/byronwai/lr-sidecar",
-   "families": []
-  },
-  {
    "repo": "seasnakes/gloria-xmb",
    "name": "gloria-xmb",
    "owner": "seasnakes",
@@ -7847,6 +7823,36 @@
    "preview": "https://raw.githubusercontent.com/Xtzdd/world-execute-me-pv/main/preview/stills/07_climax_print_proof.jpg",
    "og": "https://opengraph.githubassets.com/1/Xtzdd/world-execute-me-pv",
    "families": []
+  },
+  {
+   "repo": "amamiya-cit/world-execute-me-antigravity-mv",
+   "name": "world-execute-me-antigravity-mv",
+   "owner": "amamiya-cit",
+   "avatar": "https://avatars.githubusercontent.com/u/174264899?v=4",
+   "url": "https://github.com/amamiya-cit/world-execute-me-antigravity-mv",
+   "description": "Full-code HTML5 Canvas 2D interactive MV for Mili's world.execute(me); inside Google Antigravity UI (Gemini Neon x GPT-Image)",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "license": null,
+   "created": "2027-01-02",
+   "pushed": "2027-01-02",
+   "demo": "https://amamiya-cit.github.io/world-execute-me-antigravity-mv/",
+   "homepage": "https://amamiya-cit.github.io/world-execute-me-antigravity-mv/",
+   "bilibili": [],
+   "youtube": [],
+   "models": [
+    "Gemini",
+    "GPT"
+   ],
+   "maker": "ai",
+   "form": "web",
+   "preview": "https://raw.githubusercontent.com/amamiya-cit/world-execute-me-antigravity-mv/main/covers/cover_16x9.jpg",
+   "og": "https://opengraph.githubassets.com/1/amamiya-cit/world-execute-me-antigravity-mv",
+   "families": [
+    "Gemini",
+    "GPT / Codex"
+   ]
   }
  ]
 }
